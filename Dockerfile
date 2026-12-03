@@ -1,10 +1,10 @@
 FROM nginx:alpine
 
-# Copy static assets
-COPY index.html /usr/share/nginx/html/
-COPY style.css /usr/share/nginx/html/
+# Nginx config (custom 404, gzip, cache headers)
+COPY nginx.conf /etc/nginx/conf.d/default.conf
 
-COPY script.js /usr/share/nginx/html/
+# Static assets
+COPY index.html 404.html style.css script.js favicon.svg og-image.png /usr/share/nginx/html/
 COPY fonts/ /usr/share/nginx/html/fonts/
 
 EXPOSE 80

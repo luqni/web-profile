@@ -1,199 +1,291 @@
 /**
- * Sovereign Engineering Console - Profile Logic
- * Author: Muhammad Luqni Baehaqi
+ * Muhammad Luqni Baehaqi — web profile
+ * Logic: i18n (EN/ID), theme, mobile menu, reveals, tagline word reveal, active nav.
  */
 
 const translations = {
     en: {
-        "title": "Muhammad Luqni Baehaqi | Software Engineer & AI Architect",
-        "description": "Portfolio of Muhammad Luqni Baehaqi, a Software Engineer & AI Systems Architect. Creator of Loker Merah Putih, FastingMate, Qanaah, and Quran Mind Map.",
-        "nav_role": "Software Engineer & AI Architect",
-        "availability": "Available for High-Impact Projects",
-        "lets_connect": "Let's Connect",
-        "hero_greeting": "Hi, I'm",
-        "hero_title_prefix": "Engineering Resilient Systems &",
-        "hero_title_highlight": "Autonomous AI Solutions.",
-        "hero_subtitle": "A software engineer and problem solver specializing in distributed backend architectures, modern web applications, and autonomous AI agent workflows. I turn complex challenges into scalable, high-performance systems.",
-        "view_work": "Explore Featured Work",
-        "hire_me": "Get in Touch",
-        "stats_experience": "Core Discipline",
-        "stats_experience_val": "Software & AI Systems",
-        "stats_projects": "Production Platforms",
-        "stats_projects_val": "4 Active Deployed",
-        "stats_status": "Current Status",
-        "stats_status_val": "Open for Collaboration",
-        "tech_stack_tag": "Competency Matrix",
-        "tech_stack_title": "Core Technical Stack & Expertise",
-        "tech_stack_subtitle": "Specialized technologies and architectural patterns implemented across real-world systems.",
-        "cat_backend": "Backend & Distributed Systems",
-        "cat_ai": "Autonomous AI & Automation",
-        "cat_frontend": "Web & Progressive Web Apps",
-        "cat_devops": "DevOps & Cloud Infrastructure",
-        "featured_projects_tag": "Selected Portfolio",
-        "featured_projects_title": "Featured Engineering Projects",
-        "featured_projects_subtitle": "Production systems, progressive web applications, and autonomous multi-agent pipelines.",
-        "loker_badge": "AI AGENT CRAWLER",
-        "loker_merah_putih_desc": "An intelligent job aggregator powered by autonomous Hermes AI agent crawlers that scrape, normalize, and continuously synchronize career listings across diverse channels.",
-        "fastingmate_badge": "PWA & PRODUCTIVITY",
-        "fastingmate_desc": "A modern Progressive Web Application engineered for Muslim women to manage Ramadan fasting debts (Qadha) with peace of mind, custom scheduling, and automatic Fidyah calculations.",
-        "qanaah_badge": "OPEN SOURCE FINANCE",
-        "qanaah_desc": "A lightweight, privacy-focused open-source financial management application designed for intuitive family expense tracking and transparent budgeting.",
-        "demipena_badge": "COGNITIVE MAPPING",
-        "demipena_desc": "An innovative digital platform that visualizes the thematic hierarchy of the Holy Quran into structured mental roadmaps for academics and students.",
-        "visit_project": "Launch Application",
-        "cta_title": "Ready to build something extraordinary?",
-        "cta_desc": "From high-concurrency backend services to autonomous AI workflows—let's discuss how we can turn your vision into reliable, production-ready software.",
-        "contact_linkedin": "Connect on LinkedIn",
-        "contact_email": "Send Direct Email",
-        "footer_rights": "&copy; 2026 Muhammad Luqni Baehaqi. Crafted with precision & performance.",
-        "status_live": "Production Live"
+        title: 'Muhammad Luqni Baehaqi | Software engineer and AI architect',
+        description: 'Muhammad Luqni Baehaqi is a software engineer and AI architect. He builds distributed backends, edge AI models, and autonomous agent workflows. Creator of Loker Merah Putih, FastingMate, Qanaah, and Quran Mind Map.',
+        skip: 'Skip to content',
+        nav_skills: 'Skills',
+        nav_projects: 'Projects',
+        nav_contact: 'Contact',
+        hero_status: 'Open for collaboration',
+        h1_l1: 'Resilient systems',
+        h1_l2: 'and autonomous AI,',
+        h1_l3: 'built to ship.',
+        hero_sub: "I'm Luqni, a software engineer who designs distributed backends, edge AI models, and autonomous agent workflows that keep running in production.",
+        cta_projects: 'See my projects',
+        cta_email: 'Email me',
+        cloud_role: 'Software engineer and AI architect',
+        mini_edge: 'Edge AI',
+        mini_backend: 'Backend',
+        mini_agents: 'Agents',
+        proof_1: 'Platforms live in production',
+        proof_2: 'Edge language model that runs on a standard CPU',
+        proof_3: 'Automated health checks on iClean Plus',
+        skills_tag: 'Skills',
+        skills_title: 'Four areas I work in',
+        skills_sub: 'The tools and patterns behind the systems below.',
+        cat_backend: 'Backend and distributed systems',
+        cat_ai: 'Edge AI and autonomous agents',
+        cat_web: 'Web and progressive apps',
+        cat_devops: 'DevOps and cloud',
+        tagline: 'I build software that runs where it matters: on a server, on a phone, or on a CPU with less than 1 GB of RAM.',
+        projects_tag: 'Projects',
+        projects_title: 'Selected projects',
+        projects_sub: 'Live products, open models, and open source tools.',
+        live: 'Live',
+        open: 'Open',
+        open_app: 'Open app',
+        open_hf: 'View on Hugging Face',
+        open_gh: 'View on GitHub',
+        loker_badge: 'AI agent crawler',
+        loker_desc: 'A job aggregator where autonomous Hermes agents crawl, normalize, and sync listings from many channels.',
+        fm_badge: 'Progressive web app',
+        fm_desc: 'A progressive web app that helps Muslim women track Ramadan fasting debts (qadha), plan make up days, and calculate fidyah.',
+        qn_badge: 'Open source finance',
+        qn_desc: 'An open source family budgeting app that keeps expense tracking simple and your data private.',
+        qm_badge: 'Cognitive mapping',
+        qm_desc: 'A visual map of the themes of the Quran, built as structured roadmaps for students and academics.',
+        ak_badge: 'Edge AI model',
+        ak_desc: 'A compact Indonesian language model quantized to GGUF Q4_K_M at 762 MB. It runs on a standard CPU with under 1 GB of RAM and needs no GPU.',
+        br_badge: 'Open source tool',
+        br_desc: 'A remote control for the Google Antigravity CLI over Telegram, with inline approval buttons, a dry run plan mode, and a 180 second fail secure timeout.',
+        cta_title: 'Have a system to build?',
+        cta_sub: 'From high traffic backends to autonomous AI workflows, tell me what you are building.',
+        cta_linkedin: 'Connect on LinkedIn',
+        cta_mail: 'Send an email',
+        footer_copy: '© 2026 Muhammad Luqni Baehaqi. All rights reserved.'
     },
     id: {
-        "title": "Muhammad Luqni Baehaqi | Software Engineer & AI Architect",
-        "description": "Portofolio Muhammad Luqni Baehaqi, Software Engineer & AI Systems Architect. Pembuat Loker Merah Putih, FastingMate, Qanaah, dan Quran Mind Map.",
-        "nav_role": "Software Engineer & AI Architect",
-        "availability": "Terbuka untuk Kolaborasi & Proyek Baru",
-        "lets_connect": "Mari Terhubung",
-        "hero_greeting": "Hai, Saya",
-        "hero_title_prefix": "Membangun Sistem Tangguh &",
-        "hero_title_highlight": "Solusi AI Otonom.",
-        "hero_subtitle": "Software engineer dan pemecah masalah yang berspesialisasi dalam arsitektur backend terdistribusi, aplikasi web modern, dan alur kerja agen AI otonom. Mengubah tantangan kompleks menjadi sistem yang skalabel dan berkinerja tinggi.",
-        "view_work": "Lihat Karya Unggulan",
-        "hire_me": "Hubungi Saya",
-        "stats_experience": "Fokus Utama",
-        "stats_experience_val": "Software & Sistem AI",
-        "stats_projects": "Platform Produksi",
-        "stats_projects_val": "4 Aktif Digunakan",
-        "stats_status": "Status Ketersediaan",
-        "stats_status_val": "Terbuka Kolaborasi",
-        "tech_stack_tag": "Matriks Kompetensi",
-        "tech_stack_title": "Keahlian & Ekosistem Teknologi",
-        "tech_stack_subtitle": "Fondasi arsitektur dan teknologi yang hamba terapkan dalam membangun solusi berstandar industri.",
-        "cat_backend": "Backend & Arsitektur Terdistribusi",
-        "cat_ai": "AI Otonom & Otomasi Cerdas",
-        "cat_frontend": "Web Modern & PWA",
-        "cat_devops": "DevOps & Infrastruktur Cloud",
-        "featured_projects_tag": "Portofolio Pilihan",
-        "featured_projects_title": "Proyek Unggulan Terpilih",
-        "featured_projects_subtitle": "Platform produksi nyata, progressive web application, dan pipeline agen AI mandiri.",
-        "loker_badge": "AI AGENT CRAWLER",
-        "loker_merah_putih_desc": "Platform agregator lowongan kerja cerdas ditenagai crawler agen AI Hermes yang mengumpulkan, menormalisasi, dan memperbarui informasi lowongan secara otonom dari berbagai sumber.",
-        "fastingmate_badge": "PWA & PRODUKTIVITAS",
-        "fastingmate_desc": "Progressive Web App modern yang dirancang untuk membantu muslimah mencatat, menjadwalkan, dan melacak hutang puasa Ramadhan (Qadha) serta kalkulasi otomatis kewajiban Fidyah.",
-        "qanaah_badge": "OPEN SOURCE FINANCE",
-        "qanaah_desc": "Aplikasi open-source yang ringan dan memprioritaskan privasi data untuk pencatatan serta pengelolaan arus kas dan anggaran keluarga secara praktis.",
-        "demipena_badge": "COGNITIVE MAPPING",
-        "demipena_desc": "Platform visualisasi kognitif tematik Al-Qur'an dalam struktur hierarki bertingkat, membantu akademisi dan penghafal memahami keterkaitan tema, sub-topik, dan ayat secara menyeluruh.",
-        "cta_title": "Siap membangun sistem yang luar biasa?",
-        "cta_desc": "Mulai dari backend berskala tinggi hingga integrasi alur kerja AI otonom—mari diskusikan bagaimana mewujudkan kebutuhan teknologi Anda menjadi solusi yang teruji.",
-        "contact_linkedin": "Terhubung di LinkedIn",
-        "contact_email": "Kirim Email Langsung",
-        "footer_rights": "&copy; 2026 Muhammad Luqni Baehaqi. Dirancang dengan presisi & performa tinggi.",
-        "status_live": "Produksi Aktif"
+        title: 'Muhammad Luqni Baehaqi | Software engineer dan arsitek AI',
+        description: 'Muhammad Luqni Baehaqi adalah software engineer dan arsitek AI. Membangun backend terdistribusi, model AI edge, dan alur kerja agen otonom. Pembuat Loker Merah Putih, FastingMate, Qanaah, dan Quran Mind Map.',
+        skip: 'Lompat ke konten',
+        nav_skills: 'Keahlian',
+        nav_projects: 'Proyek',
+        nav_contact: 'Kontak',
+        hero_status: 'Terbuka untuk kolaborasi',
+        h1_l1: 'Sistem yang tangguh',
+        h1_l2: 'dan AI otonom,',
+        h1_l3: 'siap dipakai.',
+        hero_sub: 'Saya Luqni, software engineer yang merancang backend terdistribusi, model AI edge, dan alur kerja agen otonom yang tetap andal di produksi.',
+        cta_projects: 'Lihat proyek saya',
+        cta_email: 'Kirim email',
+        cloud_role: 'Software engineer dan arsitek AI',
+        mini_edge: 'AI edge',
+        mini_backend: 'Backend',
+        mini_agents: 'Agen',
+        proof_1: 'Platform aktif di produksi',
+        proof_2: 'Model bahasa edge yang berjalan di CPU standar',
+        proof_3: 'Pemeriksaan kesehatan otomatis di iClean Plus',
+        skills_tag: 'Keahlian',
+        skills_title: 'Empat bidang yang saya kerjakan',
+        skills_sub: 'Teknologi dan pola di balik sistem yang ditampilkan di bawah.',
+        cat_backend: 'Backend dan sistem terdistribusi',
+        cat_ai: 'AI edge dan agen otonom',
+        cat_web: 'Web dan aplikasi progresif',
+        cat_devops: 'DevOps dan cloud',
+        tagline: 'Saya membangun software yang berjalan di tempat yang penting: di server, di ponsel, atau di CPU dengan RAM kurang dari 1 GB.',
+        projects_tag: 'Proyek',
+        projects_title: 'Proyek pilihan',
+        projects_sub: 'Produk yang sudah live, model terbuka, dan alat open source.',
+        live: 'Aktif',
+        open: 'Terbuka',
+        open_app: 'Buka aplikasi',
+        open_hf: 'Lihat di Hugging Face',
+        open_gh: 'Lihat di GitHub',
+        loker_badge: 'Crawler agen AI',
+        loker_desc: 'Agregator lowongan kerja tempat agen Hermes otonom mengumpulkan, menormalisasi, dan menyinkronkan lowongan dari banyak kanal.',
+        fm_badge: 'Aplikasi web progresif',
+        fm_desc: 'Aplikasi web progresif untuk membantu muslimah mencatat hutang puasa Ramadhan (qadha), menjadwalkan hari pengganti, dan menghitung fidyah.',
+        qn_badge: 'Keuangan open source',
+        qn_desc: 'Aplikasi anggaran keluarga open source yang membuat pencatatan pengeluaran tetap sederhana dan data Anda tetap privat.',
+        qm_badge: 'Pemetaan kognitif',
+        qm_desc: 'Peta visual tema Al-Qur\'an yang disusun sebagai peta jalan terstruktur untuk pelajar dan akademisi.',
+        ak_badge: 'Model AI edge',
+        ak_desc: 'Model bahasa Indonesia ringkas yang dikuantisasi ke GGUF Q4_K_M sebesar 762 MB. Berjalan di CPU standar dengan RAM di bawah 1 GB tanpa GPU.',
+        br_badge: 'Alat open source',
+        br_desc: 'Kendali jarak jauh untuk CLI Google Antigravity lewat Telegram, dengan tombol persetujuan inline, mode rencana dry run, dan timeout aman 180 detik.',
+        cta_title: 'Punya sistem yang ingin dibangun?',
+        cta_sub: 'Dari backend berlalu lintas tinggi sampai alur kerja AI otonom, ceritakan apa yang sedang Anda bangun.',
+        cta_linkedin: 'Terhubung di LinkedIn',
+        cta_mail: 'Kirim email',
+        footer_copy: '© 2026 Muhammad Luqni Baehaqi. Seluruh hak cipta dilindungi.'
     }
 };
 
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let wordObserver = null;
+
+/* ───────── i18n ───────── */
 function updateContent(lang) {
-    document.querySelectorAll('[data-i18n]').forEach(element => {
-        const key = element.getAttribute('data-i18n');
-        if (translations[lang] && translations[lang][key]) {
-            if (element.tagName === 'META' && element.getAttribute('name') === 'description') {
-                element.setAttribute('content', translations[lang][key]);
-            } else {
-                element.innerHTML = translations[lang][key];
-            }
+    const dict = translations[lang];
+    if (!dict) return;
+
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const value = dict[el.getAttribute('data-i18n')];
+        if (!value) return;
+        if (el.tagName === 'META') {
+            el.setAttribute('content', value);
+        } else {
+            el.textContent = value;
         }
     });
 
-    // Update HTML lang attribute
     document.documentElement.lang = lang;
 
-    // Update button label
     const langBtn = document.getElementById('lang-toggle');
     if (langBtn) {
         langBtn.textContent = lang === 'en' ? 'ID' : 'EN';
+        langBtn.setAttribute('aria-label', lang === 'en' ? 'Ganti ke Bahasa Indonesia' : 'Switch to English');
     }
+
+    initTagline();
 }
 
 function toggleLanguage() {
-    const currentLang = localStorage.getItem('language') || 'en';
-    const newLang = currentLang === 'en' ? 'id' : 'en';
-    localStorage.setItem('language', newLang);
-    updateContent(newLang);
+    const current = localStorage.getItem('language') || 'en';
+    const next = current === 'en' ? 'id' : 'en';
+    localStorage.setItem('language', next);
+    updateContent(next);
 }
 
+/* ───────── theme ───────── */
 function toggleTheme() {
-    const isCurrentlyLight = document.body.classList.contains('light-mode');
-    const themeBtn = document.getElementById('theme-toggle');
-
-    if (isCurrentlyLight) {
-        // Switch to Dark mode
-        document.body.classList.remove('light-mode');
-        localStorage.setItem('theme', 'dark');
-        if (themeBtn) themeBtn.textContent = '☀️';
-    } else {
-        // Switch to Light mode
-        document.body.classList.add('light-mode');
-        localStorage.setItem('theme', 'light');
-        if (themeBtn) themeBtn.textContent = '🌙';
-    }
+    const root = document.documentElement;
+    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', next === 'dark' ? '#1F1F1F' : '#E6EFFB');
 }
 
-// Parallax Subtle Effect for Hero
-function parallaxEffect() {
-    const scrolled = window.scrollY;
-    const heroContent = document.querySelector('.hero-content');
-    if (heroContent && scrolled < 600) {
-        heroContent.style.transform = `translateY(${scrolled * 0.15}px)`;
-        heroContent.style.opacity = Math.max(0, 1 - (scrolled / 700));
+/* ───────── mobile menu ───────── */
+function setMenu(open) {
+    const toggle = document.getElementById('menu-toggle');
+    const panel = document.getElementById('mobile-menu');
+    document.body.classList.toggle('menu-open', open);
+    if (toggle) {
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     }
+    if (panel) panel.setAttribute('aria-hidden', String(!open));
+    document.body.style.overflow = open ? 'hidden' : '';
 }
 
-// Scroll Reveal with IntersectionObserver
+function initMenu() {
+    const toggle = document.getElementById('menu-toggle');
+    if (!toggle) return;
+    toggle.addEventListener('click', () => setMenu(!document.body.classList.contains('menu-open')));
+    document.querySelectorAll('.mobile-link').forEach((link) => link.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && document.body.classList.contains('menu-open')) {
+            setMenu(false);
+            toggle.focus();
+        }
+    });
+    window.matchMedia('(min-width: 768px)').addEventListener('change', (e) => {
+        if (e.matches) setMenu(false);
+    });
+}
+
+/* ───────── scroll reveal (once) ───────── */
 function initScrollReveal() {
+    const items = document.querySelectorAll('.reveal');
+    if (reduceMotion || !('IntersectionObserver' in window)) {
+        items.forEach((el) => el.classList.add('in', 'settled'));
+        return;
+    }
     const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
+        entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const el = entry.target;
+            el.classList.add('in');
+            observer.unobserve(el);
+            // after the entrance, hand transforms back to hover states
+            setTimeout(() => el.classList.add('settled'), 1100);
+        });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach((el) => observer.observe(el));
+}
+
+/* ───────── tagline: words light up one by one ───────── */
+function initTagline() {
+    const el = document.getElementById('tagline');
+    if (!el) return;
+
+    if (wordObserver) wordObserver.disconnect();
+
+    const text = el.textContent.trim();
+    el.textContent = '';
+    text.split(/\s+/).forEach((word, i, arr) => {
+        const span = document.createElement('span');
+        span.className = 'w';
+        span.textContent = word;
+        el.appendChild(span);
+        if (i < arr.length - 1) el.appendChild(document.createTextNode(' '));
+    });
+
+    const words = el.querySelectorAll('.w');
+    if (reduceMotion || !('IntersectionObserver' in window)) {
+        words.forEach((w) => w.classList.add('on'));
+        return;
+    }
+
+    // a word turns on once it passes the trigger line (65% down the viewport)
+    wordObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('on');
+            wordObserver.unobserve(entry.target);
+        });
+    }, { rootMargin: '0px 0px -35% 0px', threshold: 0 });
+    words.forEach((w) => wordObserver.observe(w));
+}
+
+/* ───────── current section in nav ───────── */
+function initActiveNav() {
+    const links = document.querySelectorAll('.nav-link[data-section]');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+
+    const map = new Map();
+    links.forEach((link) => {
+        const section = document.getElementById(link.dataset.section);
+        if (section) map.set(section, link);
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            const link = map.get(entry.target);
+            if (!link) return;
             if (entry.isIntersecting) {
-                entry.target.classList.add('reveal-visible');
-                observer.unobserve(entry.target);
+                links.forEach((l) => l.removeAttribute('aria-current'));
+                link.setAttribute('aria-current', 'true');
+            } else if (link.getAttribute('aria-current') === 'true') {
+                link.removeAttribute('aria-current');
             }
         });
-    }, { rootMargin: '0px 0px -40px 0px', threshold: 0.1 });
+    }, { rootMargin: '-40% 0px -50% 0px', threshold: 0 });
 
-    document.querySelectorAll('.reveal-up').forEach(el => observer.observe(el));
+    map.forEach((_, section) => observer.observe(section));
 }
 
-// Initialize System
+/* ───────── init ───────── */
 function init() {
-    // Parallax & Reveal
-    window.addEventListener('scroll', parallaxEffect, { passive: true });
     initScrollReveal();
+    initMenu();
+    initActiveNav();
 
-    // Theme Management
-    const savedTheme = localStorage.getItem('theme');
     const themeBtn = document.getElementById('theme-toggle');
-
-    if (savedTheme === 'light') {
-        document.body.classList.add('light-mode');
-        if (themeBtn) themeBtn.textContent = '🌙';
-    } else {
-        // Default is Dark Mode
-        document.body.classList.remove('light-mode');
-        if (themeBtn) themeBtn.textContent = '☀️';
-    }
-
-    // Language Management
-    const savedLang = localStorage.getItem('language') || 'en';
     const langBtn = document.getElementById('lang-toggle');
-    if (langBtn) langBtn.textContent = savedLang === 'en' ? 'ID' : 'EN';
-    updateContent(savedLang);
-
-    // Event Listeners
     if (themeBtn) themeBtn.addEventListener('click', toggleTheme);
     if (langBtn) langBtn.addEventListener('click', toggleLanguage);
+
+    updateContent(localStorage.getItem('language') || 'en');
 }
 
-// Safe bootstrap
 if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
 } else {

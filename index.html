@@ -1,407 +1,431 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n="title">Muhammad Luqni Baehaqi | Software Engineer & AI Architect</title>
+    <title data-i18n="title">Muhammad Luqni Baehaqi | Software engineer and AI architect</title>
     <meta name="description" data-i18n="description"
-        content="Portfolio of Muhammad Luqni Baehaqi, a Software Engineer & AI Systems Architect. Creator of Loker Merah Putih, FastingMate, Qanaah, and Quran Mind Map.">
-    <link rel="stylesheet" href="style.css?v=3.0">
-    <link rel="icon"
-        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
-
-    <!-- SEO & Metadata -->
-    <meta name="keywords"
-        content="Muhammad Luqni Baehaqi, Software Engineer, AI Systems Architect, Autonomous AI, Backend Engineer, Laravel, Springboot, Golang, Python, Portfolio, Indonesia">
+        content="Muhammad Luqni Baehaqi is a software engineer and AI architect. He builds distributed backends, edge AI models, and autonomous agent workflows. Creator of Loker Merah Putih, FastingMate, Qanaah, and Quran Mind Map.">
+    <meta name="theme-color" content="#E6EFFB">
     <meta name="author" content="Muhammad Luqni Baehaqi">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://luqni.my.id/">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css?v=4.0">
 
-    <!-- Open Graph / Facebook -->
+    <!-- Apply saved theme before first paint -->
+    <script>
+        (function () {
+            document.documentElement.classList.add('js');
+            try {
+                var t = localStorage.getItem('theme');
+                if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+
+    <meta name="keywords"
+        content="Muhammad Luqni Baehaqi, software engineer, AI architect, edge AI, autonomous agents, backend engineer, Laravel, Spring Boot, Golang, Python, Indonesia">
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://luqni.my.id/">
-    <meta property="og:title" content="Muhammad Luqni Baehaqi | Software Engineer & AI Architect">
+    <meta property="og:title" content="Muhammad Luqni Baehaqi | Software engineer and AI architect">
     <meta property="og:description"
-        content="Portfolio of Muhammad Luqni Baehaqi, specializing in high-performance Web Architecture, Distributed Backends, and Autonomous AI Automation.">
-    <meta property="og:image" content="https://luqni.my.id/og-image.jpg">
+        content="Distributed backends, edge AI models, and autonomous agent workflows that keep running in production.">
+    <meta property="og:image" content="https://luqni.my.id/og-image.png">
 
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://luqni.my.id/">
-    <meta property="twitter:title" content="Muhammad Luqni Baehaqi | Software Engineer & AI Architect">
-    <meta property="twitter:description"
-        content="Portfolio of Muhammad Luqni Baehaqi, specializing in high-performance Web Architecture, Distributed Backends, and Autonomous AI Automation.">
-    <meta property="twitter:image" content="https://luqni.my.id/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Muhammad Luqni Baehaqi | Software engineer and AI architect">
+    <meta name="twitter:description"
+        content="Distributed backends, edge AI models, and autonomous agent workflows that keep running in production.">
+    <meta name="twitter:image" content="https://luqni.my.id/og-image.png">
 
-    <!-- Geo Tags (Indonesia) -->
     <meta name="geo.region" content="ID">
     <meta name="geo.placename" content="Indonesia">
-    <meta name="geo.position" content="-0.7893;113.9213">
-    <meta name="ICBM" content="-0.7893, 113.9213">
 
-    <!-- Structured Data (JSON-LD) for Search & AI Engines -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Muhammad Luqni Baehaqi",
-      "jobTitle": "Software Engineer & AI Architect",
+      "jobTitle": "Software engineer and AI architect",
       "url": "https://luqni.my.id",
       "sameAs": [
         "https://linkedin.com/in/muhammad-luqni-baehaqi",
-        "https://github.com/luqni"
+        "https://github.com/luqni",
+        "https://huggingface.co/akal-lm"
       ],
-      "knowsAbout": ["Distributed Systems", "AI Automation", "Software Engineering", "Spring Boot", "Laravel", "Golang", "Python", "Autonomous Agents"],
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "ID"
-      },
-      "description": "Software engineer and problem solver specializing in distributed backend architectures, modern web applications, and autonomous AI agent workflows."
+      "knowsAbout": ["Distributed systems", "Edge AI", "Autonomous agents", "Spring Boot", "Laravel", "Golang", "Python"],
+      "address": { "@type": "PostalAddress", "addressCountry": "ID" },
+      "description": "Software engineer who builds distributed backends, edge AI models, and autonomous agent workflows."
     }
     </script>
 </head>
 
 <body>
-    <!-- Top Navigation Header -->
-    <div class="header-wrapper">
-        <div class="container">
-            <header>
-                <div class="brand-block">
-                    <div class="brand-avatar">MLB</div>
-                    <div class="brand-text">
-                        <span class="brand-name">Luqni Baehaqi</span>
-                        <span class="brand-role" data-i18n="nav_role">Software Engineer & AI Architect</span>
-                    </div>
-                </div>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-cloud" viewBox="0 0 256 256" fill="currentColor"><path d="M160,36A92.09,92.09,0,0,0,79,84.36,68,68,0,1,0,72,220h88a92,92,0,0,0,0-184Zm0,160H72a44,44,0,0,1-1.82-88A91.86,91.86,0,0,0,68,128a12,12,0,0,0,24,0,68,68,0,1,1,68,68Z"/></symbol>
+<symbol id="i-moon" viewBox="0 0 256 256" fill="currentColor"><path d="M236.37,139.4a12,12,0,0,0-12-3A84.07,84.07,0,0,1,119.6,31.59a12,12,0,0,0-15-15A108.86,108.86,0,0,0,49.69,55.07,108,108,0,0,0,136,228a107.09,107.09,0,0,0,64.93-21.69,108.86,108.86,0,0,0,38.44-54.94A12,12,0,0,0,236.37,139.4Zm-49.88,47.74A84,84,0,0,1,68.86,69.51,84.93,84.93,0,0,1,92.27,48.29Q92,52.13,92,56A108.12,108.12,0,0,0,200,164q3.87,0,7.71-.27A84.79,84.79,0,0,1,186.49,187.14Z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 256 256" fill="currentColor"><path d="M116,36V20a12,12,0,0,1,24,0V36a12,12,0,0,1-24,0Zm80,92a68,68,0,1,1-68-68A68.07,68.07,0,0,1,196,128Zm-24,0a44,44,0,1,0-44,44A44.05,44.05,0,0,0,172,128ZM51.51,68.49a12,12,0,1,0,17-17l-12-12a12,12,0,0,0-17,17Zm0,119-12,12a12,12,0,0,0,17,17l12-12a12,12,0,1,0-17-17ZM196,72a12,12,0,0,0,8.49-3.51l12-12a12,12,0,0,0-17-17l-12,12A12,12,0,0,0,196,72Zm8.49,115.51a12,12,0,0,0-17,17l12,12a12,12,0,0,0,17-17ZM48,128a12,12,0,0,0-12-12H20a12,12,0,0,0,0,24H36A12,12,0,0,0,48,128Zm80,80a12,12,0,0,0-12,12v16a12,12,0,0,0,24,0V220A12,12,0,0,0,128,208Zm108-92H220a12,12,0,0,0,0,24h16a12,12,0,0,0,0-24Z"/></symbol>
+<symbol id="i-arrow-down" viewBox="0 0 256 256" fill="currentColor"><path d="M208.49,152.49l-72,72a12,12,0,0,1-17,0l-72-72a12,12,0,0,1,17-17L116,187V40a12,12,0,0,1,24,0V187l51.51-51.52a12,12,0,0,1,17,17Z"/></symbol>
+<symbol id="i-envelope" viewBox="0 0 256 256" fill="currentColor"><path d="M224,44H32A12,12,0,0,0,20,56V192a20,20,0,0,0,20,20H216a20,20,0,0,0,20-20V56A12,12,0,0,0,224,44ZM193.15,68,128,127.72,62.85,68ZM44,188V83.28l75.89,69.57a12,12,0,0,0,16.22,0L212,83.28V188Z"/></symbol>
+<symbol id="i-cpu" viewBox="0 0 256 256" fill="currentColor"><path d="M156,88H100a12,12,0,0,0-12,12v56a12,12,0,0,0,12,12h56a12,12,0,0,0,12-12V100A12,12,0,0,0,156,88Zm-12,56H112V112h32Zm88-4H220V116h12a12,12,0,0,0,0-24H220V56a20,20,0,0,0-20-20H164V24a12,12,0,0,0-24,0V36H116V24a12,12,0,0,0-24,0V36H56A20,20,0,0,0,36,56V92H24a12,12,0,0,0,0,24H36v24H24a12,12,0,0,0,0,24H36v36a20,20,0,0,0,20,20H92v12a12,12,0,0,0,24,0V220h24v12a12,12,0,0,0,24,0V220h36a20,20,0,0,0,20-20V164h12a12,12,0,0,0,0-24Zm-36,56H60V60H196Z"/></symbol>
+<symbol id="i-database" viewBox="0 0 256 256" fill="currentColor"><path d="M196,35.52C177.62,25.51,153.48,20,128,20S78.38,25.51,60,35.52C39.37,46.79,28,62.58,28,80v96c0,17.42,11.37,33.21,32,44.48,18.35,10,42.49,15.52,68,15.52s49.62-5.51,68-15.52c20.66-11.27,32-27.06,32-44.48V80C228,62.58,216.63,46.79,196,35.52ZM204,128c0,17-31.21,36-76,36s-76-19-76-36v-8.46a88.9,88.9,0,0,0,8,4.94c18.35,10,42.49,15.52,68,15.52s49.62-5.51,68-15.52a88.9,88.9,0,0,0,8-4.94ZM128,44c44.79,0,76,19,76,36s-31.21,36-76,36S52,97,52,80,83.21,44,128,44Zm0,168c-44.79,0-76-19-76-36v-8.46a88.9,88.9,0,0,0,8,4.94c18.35,10,42.49,15.52,68,15.52s49.62-5.51,68-15.52a88.9,88.9,0,0,0,8-4.94V176C204,193,172.79,212,128,212Z"/></symbol>
+<symbol id="i-robot" viewBox="0 0 256 256" fill="currentColor"><path d="M72,104a16,16,0,1,1,16,16A16,16,0,0,1,72,104Zm96,16a16,16,0,1,0-16-16A16,16,0,0,0,168,120Zm68-40V192a36,36,0,0,1-36,36H56a36,36,0,0,1-36-36V80A36,36,0,0,1,56,44h60V16a12,12,0,0,1,24,0V44h60A36,36,0,0,1,236,80Zm-24,0a12,12,0,0,0-12-12H56A12,12,0,0,0,44,80V192a12,12,0,0,0,12,12H200a12,12,0,0,0,12-12Zm-12,82a30,30,0,0,1-30,30H86a30,30,0,0,1,0-60h84A30,30,0,0,1,200,162Zm-80-6v12h16V156ZM86,168H96V156H86a6,6,0,0,0,0,12Zm90-6a6,6,0,0,0-6-6H160v12h10A6,6,0,0,0,176,162Z"/></symbol>
+<symbol id="i-brain" viewBox="0 0 256 256" fill="currentColor"><path d="M252,124a60.14,60.14,0,0,0-32-53.08,52,52,0,0,0-92-32.11A52,52,0,0,0,36,70.92a60,60,0,0,0,0,106.14,52,52,0,0,0,92,32.13,52,52,0,0,0,92-32.13A60.05,60.05,0,0,0,252,124ZM88,204a28,28,0,0,1-26.85-20.07c1,0,1.89.07,2.85.07h8a12,12,0,0,0,0-24H64A36,36,0,0,1,52,90.05a12,12,0,0,0,8-11.32V72a28,28,0,0,1,56,0v60.18a51.61,51.61,0,0,0-7.2-3.85,12,12,0,1,0-9.6,22A28,28,0,0,1,88,204Zm104-44h-8a12,12,0,0,0,0,24h8c1,0,1.9,0,2.85-.07a28,28,0,1,1-38-33.61,12,12,0,1,0-9.6-22,51.61,51.61,0,0,0-7.2,3.85V72a28,28,0,0,1,56,0v6.73a12,12,0,0,0,8,11.32,36,36,0,0,1-12,70Zm16-44a12,12,0,0,1-12,12,40,40,0,0,1-40-40V84a12,12,0,0,1,24,0v4a16,16,0,0,0,16,16A12,12,0,0,1,208,116ZM100,88a40,40,0,0,1-40,40,12,12,0,0,1,0-24A16,16,0,0,0,76,88V84a12,12,0,0,1,24,0Z"/></symbol>
+<symbol id="i-globe" viewBox="0 0 256 256" fill="currentColor"><path d="M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm0,187a113.4,113.4,0,0,1-20.39-35h40.82a116.94,116.94,0,0,1-10,20.77A108.61,108.61,0,0,1,128,207Zm-26.49-59a135.42,135.42,0,0,1,0-40h53a135.42,135.42,0,0,1,0,40ZM44,128a83.49,83.49,0,0,1,2.43-20H77.25a160.63,160.63,0,0,0,0,40H46.43A83.49,83.49,0,0,1,44,128Zm84-79a113.4,113.4,0,0,1,20.39,35H107.59a116.94,116.94,0,0,1,10-20.77A108.61,108.61,0,0,1,128,49Zm50.73,59h30.82a83.52,83.52,0,0,1,0,40H178.75a160.63,160.63,0,0,0,0-40Zm20.77-24H173.71a140.82,140.82,0,0,0-15.5-34.36A84.51,84.51,0,0,1,199.52,84ZM97.79,49.64A140.82,140.82,0,0,0,82.29,84H56.48A84.51,84.51,0,0,1,97.79,49.64ZM56.48,172H82.29a140.82,140.82,0,0,0,15.5,34.36A84.51,84.51,0,0,1,56.48,172Zm101.73,34.36A140.82,140.82,0,0,0,173.71,172h25.81A84.51,84.51,0,0,1,158.21,206.36Z"/></symbol>
+<symbol id="i-cloud-up" viewBox="0 0 256 256" fill="currentColor"><path d="M196.49,151.51a12,12,0,0,1-17,17L168,157v51a12,12,0,0,1-24,0V157l-11.51,11.52a12,12,0,1,1-17-17l32-32a12,12,0,0,1,17,0ZM160,36A92.08,92.08,0,0,0,79,84.37,68,68,0,1,0,72,220h28a12,12,0,0,0,0-24H72a44,44,0,0,1-1.81-87.95A91.7,91.7,0,0,0,68,128a12,12,0,0,0,24,0,68,68,0,1,1,132.6,21.29,12,12,0,1,0,22.8,7.51A92.06,92.06,0,0,0,160,36Z"/></symbol>
+<symbol id="i-briefcase" viewBox="0 0 256 256" fill="currentColor"><path d="M100,100a12,12,0,0,1,12-12h32a12,12,0,0,1,0,24H112A12,12,0,0,1,100,100ZM236,68V196a20,20,0,0,1-20,20H40a20,20,0,0,1-20-20V68A20,20,0,0,1,40,48H76V40a28,28,0,0,1,28-28h48a28,28,0,0,1,28,28v8h36A20,20,0,0,1,236,68ZM100,48h56V40a4,4,0,0,0-4-4H104a4,4,0,0,0-4,4ZM44,72v35.23A180.06,180.06,0,0,0,128,128a180,180,0,0,0,84-20.78V72ZM212,192V133.94A204.27,204.27,0,0,1,128,152a204.21,204.21,0,0,1-84-18.06V192Z"/></symbol>
+<symbol id="i-moon-stars" viewBox="0 0 256 256" fill="currentColor"><path d="M244,96a12,12,0,0,1-12,12H220v12a12,12,0,0,1-24,0V108H184a12,12,0,0,1,0-24h12V72a12,12,0,0,1,24,0V84h12A12,12,0,0,1,244,96ZM144,60h4v4a12,12,0,0,0,24,0V60h4a12,12,0,0,0,0-24h-4V32a12,12,0,0,0-24,0v4h-4a12,12,0,0,0,0,24Zm75.81,90.38A12,12,0,0,1,222,162.3,100,100,0,1,1,93.7,34a12,12,0,0,1,15.89,13.6A85.12,85.12,0,0,0,108,64a84.09,84.09,0,0,0,84,84,85.22,85.22,0,0,0,16.37-1.59A12,12,0,0,1,219.81,150.38ZM190,172A108.13,108.13,0,0,1,84,66,76,76,0,1,0,190,172Z"/></symbol>
+<symbol id="i-coins" viewBox="0 0 256 256" fill="currentColor"><path d="M232.76,137.88A28.39,28.39,0,0,0,208.13,133L172,141.26c0-.42,0-.84,0-1.26a32,32,0,0,0-32-32H89.94a35.76,35.76,0,0,0-25.45,10.54L43,140H20A20,20,0,0,0,0,160v40a20,20,0,0,0,20,20H120a11.89,11.89,0,0,0,2.91-.36l64-16a11.4,11.4,0,0,0,1.79-.6l38.82-16.54c.23-.09.45-.19.67-.3a28.61,28.61,0,0,0,4.57-48.32ZM36,196H24V164H36Zm181.68-31.39-37.51,16L118.52,196H60V157l21.46-21.46A11.93,11.93,0,0,1,89.94,132H140a8,8,0,0,1,0,16H112a12,12,0,0,0,0,24h32a12.19,12.19,0,0,0,2.69-.3l67-15.41.47-.12a4.61,4.61,0,0,1,5.82,4.44A4.58,4.58,0,0,1,217.68,164.61ZM164,100a40.36,40.36,0,0,0,5.18-.34,40,40,0,1,0,29.67-59.32A40,40,0,1,0,164,100Zm40-36a16,16,0,1,1-16,16A16,16,0,0,1,204,64ZM164,44a16,16,0,0,1,12.94,6.58A39.9,39.9,0,0,0,164.2,76H164a16,16,0,0,1,0-32Z"/></symbol>
+<symbol id="i-tree" viewBox="0 0 256 256" fill="currentColor"><path d="M160,116h48a20,20,0,0,0,20-20V48a20,20,0,0,0-20-20H160a20,20,0,0,0-20,20V60H128a28,28,0,0,0-28,28v28H76v-4A20,20,0,0,0,56,92H24A20,20,0,0,0,4,112v32a20,20,0,0,0,20,20H56a20,20,0,0,0,20-20v-4h24v28a28,28,0,0,0,28,28h12v12a20,20,0,0,0,20,20h48a20,20,0,0,0,20-20V160a20,20,0,0,0-20-20H160a20,20,0,0,0-20,20v12H128a4,4,0,0,1-4-4V88a4,4,0,0,1,4-4h12V96A20,20,0,0,0,160,116ZM52,140H28V116H52Zm112,24h40v40H164Zm0-112h40V92H164Z"/></symbol>
+<symbol id="i-terminal" viewBox="0 0 256 256" fill="currentColor"><path d="M72.5,150.63,100.79,128,72.5,105.37a12,12,0,1,1,15-18.74l40,32a12,12,0,0,1,0,18.74l-40,32a12,12,0,0,1-15-18.74ZM144,172h32a12,12,0,0,0,0-24H144a12,12,0,0,0,0,24ZM236,56V200a20,20,0,0,1-20,20H40a20,20,0,0,1-20-20V56A20,20,0,0,1,40,36H216A20,20,0,0,1,236,56Zm-24,4H44V196H212Z"/></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 256 256" fill="currentColor"><path d="M216,20H40A20,20,0,0,0,20,40V216a20,20,0,0,0,20,20H216a20,20,0,0,0,20-20V40A20,20,0,0,0,216,20Zm-4,192H44V44H212ZM112,176V120a12,12,0,0,1,21.43-7.41A40,40,0,0,1,192,148v28a12,12,0,0,1-24,0V148a16,16,0,0,0-32,0v28a12,12,0,0,1-24,0ZM96,120v56a12,12,0,0,1-24,0V120a12,12,0,0,1,24,0ZM68,80A16,16,0,1,1,84,96,16,16,0,0,1,68,80Z"/></symbol>
+<symbol id="i-github" viewBox="0 0 256 256" fill="currentColor"><path d="M212.62,75.17A63.7,63.7,0,0,0,206.39,26,12,12,0,0,0,196,20a63.71,63.71,0,0,0-50,24H126A63.71,63.71,0,0,0,76,20a12,12,0,0,0-10.39,6,63.7,63.7,0,0,0-6.23,49.17A61.5,61.5,0,0,0,52,104v8a60.1,60.1,0,0,0,45.76,58.28A43.66,43.66,0,0,0,92,192v4H76a20,20,0,0,1-20-20,44.05,44.05,0,0,0-44-44,12,12,0,0,0,0,24,20,20,0,0,1,20,20,44.05,44.05,0,0,0,44,44H92v12a12,12,0,0,0,24,0V192a20,20,0,0,1,40,0v40a12,12,0,0,0,24,0V192a43.66,43.66,0,0,0-5.76-21.72A60.1,60.1,0,0,0,220,112v-8A61.5,61.5,0,0,0,212.62,75.17ZM196,112a36,36,0,0,1-36,36H112a36,36,0,0,1-36-36v-8a37.87,37.87,0,0,1,6.13-20.12,11.65,11.65,0,0,0,1.58-11.49,39.9,39.9,0,0,1-.4-27.72,39.87,39.87,0,0,1,26.41,17.8A12,12,0,0,0,119.82,68h32.35a12,12,0,0,0,10.11-5.53,39.84,39.84,0,0,1,26.41-17.8,39.9,39.9,0,0,1-.4,27.72,12,12,0,0,0,1.61,11.53A37.85,37.85,0,0,1,196,104Z"/></symbol>
+</svg>
 
-                <div class="header-controls">
-                    <button id="theme-toggle" class="ctrl-btn ctrl-btn-icon" aria-label="Toggle Theme" title="Toggle Theme">☀️</button>
-                    <button id="lang-toggle" class="ctrl-btn" aria-label="Toggle Language" title="Toggle Language">ID</button>
-                    <a href="https://linkedin.com/in/muhammad-luqni-baehaqi" target="_blank" rel="noopener noreferrer" class="ctrl-btn btn-connect"
-                        data-i18n="lets_connect">Let's Connect</a>
-                </div>
-            </header>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+    <!-- Floating navigation -->
+    <header class="nav" id="nav">
+        <a class="nav-brand" href="#top" aria-label="Luqni Baehaqi, back to top">
+            <span class="nav-mark" aria-hidden="true">
+                <svg class="icon"><use href="#i-cloud"/></svg>
+            </span>
+            <span class="nav-name title-4">Luqni Baehaqi</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+            <a class="nav-link title-4" href="#skills" data-section="skills" data-i18n="nav_skills">Skills</a>
+            <a class="nav-link title-4" href="#projects" data-section="projects" data-i18n="nav_projects">Projects</a>
+            <a class="nav-link title-4" href="#contact" data-section="contact" data-i18n="nav_contact">Contact</a>
+        </nav>
+
+        <div class="nav-controls">
+            <button id="lang-toggle" class="chip-btn button-sm" type="button" aria-label="Switch language" title="Switch language">ID</button>
+            <button id="theme-toggle" class="chip-btn chip-btn-icon" type="button" aria-label="Switch theme" title="Switch theme">
+                <svg class="icon icon-moon"><use href="#i-moon"/></svg>
+                <svg class="icon icon-sun"><use href="#i-sun"/></svg>
+            </button>
+            <button id="menu-toggle" class="chip-btn chip-btn-icon menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="menu-lines" aria-hidden="true"><span></span><span></span></span>
+            </button>
         </div>
+    </header>
+
+    <!-- Mobile menu panel -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <nav class="mobile-menu-inner" aria-label="Mobile">
+            <a class="mobile-link heading-4" href="#skills" data-i18n="nav_skills">Skills</a>
+            <a class="mobile-link heading-4" href="#projects" data-i18n="nav_projects">Projects</a>
+            <a class="mobile-link heading-4" href="#contact" data-i18n="nav_contact">Contact</a>
+        </nav>
     </div>
 
-    <main class="container">
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="hero-content">
-                <div class="availability-pill reveal-up">
-                    <span class="status-dot"></span>
-                    <span data-i18n="availability">Available for High-Impact Projects</span>
+    <main id="main">
+        <!-- ───────── Hero ───────── -->
+        <section class="hero" id="top">
+            <div class="sky" aria-hidden="true">
+                <span class="sky-cloud sky-cloud-1"></span>
+                <span class="sky-cloud sky-cloud-2"></span>
+            </div>
+
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="status-pill caption-1 reveal">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span data-i18n="hero_status">Open for collaboration</span>
+                    </p>
+
+                    <h1 class="heading-1 hero-title reveal" style="--d:80ms">
+                        <span class="hero-line" data-i18n="h1_l1">Resilient systems</span>
+                        <span class="hero-line" data-i18n="h1_l2">and autonomous AI,</span>
+                        <span class="hero-line" data-i18n="h1_l3">built to ship.</span>
+                    </h1>
+
+                    <p class="body-3 hero-sub reveal" style="--d:160ms" data-i18n="hero_sub">I'm Luqni, a software engineer who designs distributed backends, edge AI models, and autonomous agent workflows that keep running in production.</p>
+
+                    <div class="hero-actions reveal" style="--d:240ms">
+                        <a class="btn btn-primary button-md" href="#projects">
+                            <span data-i18n="cta_projects">See my projects</span>
+                            <svg class="icon"><use href="#i-arrow-down"/></svg>
+                        </a>
+                        <a class="btn btn-soft button-md" href="mailto:mluqnibaehaqi@gmail.com">
+                            <svg class="icon"><use href="#i-envelope"/></svg>
+                            <span data-i18n="cta_email">Email me</span>
+                        </a>
+                    </div>
                 </div>
 
-                <h1 class="reveal-up delay-100">
-                    <span data-i18n="hero_title_prefix">Engineering Resilient Systems &</span><br>
-                    <span class="hero-highlight" data-i18n="hero_title_highlight">Autonomous AI Solutions.</span>
-                </h1>
+                <div class="hero-visual reveal" style="--d:200ms" aria-hidden="false">
+                    <div class="cloud-hero">
+                        <div class="cloud-shape">
+                            <span class="cs cs-base"></span>
+                            <span class="cs cs-a"></span>
+                            <span class="cs cs-b"></span>
+                            <span class="cs cs-c"></span>
+                        </div>
+                        <div class="cloud-content">
+                            <div class="avatar" role="img" aria-label="Monogram MLB">
+                                <span class="heading-5">MLB</span>
+                            </div>
+                            <p class="title-2 cloud-name">Muhammad Luqni Baehaqi</p>
+                            <p class="body-6 cloud-role" data-i18n="cloud_role">Software engineer and AI architect</p>
+                        </div>
+                    </div>
 
-                <p class="hero-subtitle reveal-up delay-200" data-i18n="hero_subtitle">
-                    A software engineer and problem solver specializing in distributed backend architectures, modern web applications, and autonomous AI agent workflows. I turn complex challenges into scalable, high-performance systems.
-                </p>
-
-                <div class="hero-actions reveal-up delay-300">
-                    <a href="#projects" class="btn btn-primary" data-i18n="view_work">Explore Featured Work</a>
-                    <a href="https://linkedin.com/in/muhammad-luqni-baehaqi" target="_blank" rel="noopener noreferrer" class="btn btn-outline"
-                        data-i18n="hire_me">Get in Touch</a>
+                    <span class="mini-cloud mini-1 button-sm"><svg class="icon"><use href="#i-cpu"/></svg><span data-i18n="mini_edge">Edge AI</span></span>
+                    <span class="mini-cloud mini-2 button-sm"><svg class="icon"><use href="#i-database"/></svg><span data-i18n="mini_backend">Backend</span></span>
+                    <span class="mini-cloud mini-3 button-sm"><svg class="icon"><use href="#i-robot"/></svg><span data-i18n="mini_agents">Agents</span></span>
                 </div>
+            </div>
 
-                <!-- Telemetry & Focus Strip -->
-                <div class="telemetry-strip reveal-up delay-300">
-                    <div class="telemetry-item">
-                        <div class="telemetry-value">Full-Stack & AI</div>
-                        <div class="telemetry-label" data-i18n="stats_experience">Core Discipline</div>
-                    </div>
-                    <div class="telemetry-item">
-                        <div class="telemetry-value">4 Active</div>
-                        <div class="telemetry-label" data-i18n="stats_projects">Production Platforms</div>
-                    </div>
-                    <div class="telemetry-item">
-                        <div class="telemetry-value" style="color: var(--accent-emerald);">Open for Collab</div>
-                        <div class="telemetry-label" data-i18n="stats_status">Current Status</div>
-                    </div>
+            <!-- Proof strip -->
+            <div class="container">
+                <ul class="proof reveal" style="--d:300ms">
+                    <li class="proof-item">
+                        <span class="heading-4 proof-value">4</span>
+                        <span class="body-6 proof-label" data-i18n="proof_1">Platforms live in production</span>
+                    </li>
+                    <li class="proof-item">
+                        <span class="heading-4 proof-value">762 MB</span>
+                        <span class="body-6 proof-label" data-i18n="proof_2">Edge language model that runs on a standard CPU</span>
+                    </li>
+                    <li class="proof-item">
+                        <span class="heading-4 proof-value">24/7</span>
+                        <span class="body-6 proof-label" data-i18n="proof_3">Automated health checks on iClean Plus</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ───────── Skills ───────── -->
+        <section class="section" id="skills" aria-labelledby="skills-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <p class="eyebrow caption-3" data-i18n="skills_tag">Skills</p>
+                    <h2 class="heading-3" id="skills-title" data-i18n="skills_title">Four areas I work in</h2>
+                    <p class="body-3 muted" data-i18n="skills_sub">The tools and patterns behind the systems below.</p>
+                </header>
+
+                <div class="grid grid-2">
+                    <article class="card reveal">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-database"/></svg></span>
+                        <h3 class="heading-6" data-i18n="cat_backend">Backend and distributed systems</h3>
+                        <ul class="chips">
+                            <li class="chip caption-1">Spring Boot</li>
+                            <li class="chip caption-1">Laravel</li>
+                            <li class="chip caption-1">Golang</li>
+                            <li class="chip caption-1">Python</li>
+                            <li class="chip caption-1">FastAPI</li>
+                            <li class="chip caption-1">REST and gRPC</li>
+                            <li class="chip caption-1">PostgreSQL</li>
+                            <li class="chip caption-1">MySQL</li>
+                            <li class="chip caption-1">Redis</li>
+                        </ul>
+                    </article>
+
+                    <article class="card reveal" style="--d:80ms">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-brain"/></svg></span>
+                        <h3 class="heading-6" data-i18n="cat_ai">Edge AI and autonomous agents</h3>
+                        <ul class="chips">
+                            <li class="chip caption-1">PyTorch</li>
+                            <li class="chip caption-1">GGUF</li>
+                            <li class="chip caption-1">llama.cpp</li>
+                            <li class="chip caption-1">LoRA fine tuning</li>
+                            <li class="chip caption-1">Model Context Protocol</li>
+                            <li class="chip caption-1">RAG pipelines</li>
+                            <li class="chip caption-1">Hermes Agent</li>
+                            <li class="chip caption-1">Google Antigravity</li>
+                            <li class="chip caption-1">n8n</li>
+                        </ul>
+                    </article>
+
+                    <article class="card reveal" style="--d:160ms">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-globe"/></svg></span>
+                        <h3 class="heading-6" data-i18n="cat_web">Web and progressive apps</h3>
+                        <ul class="chips">
+                            <li class="chip caption-1">Progressive web apps</li>
+                            <li class="chip caption-1">JavaScript</li>
+                            <li class="chip caption-1">Responsive UX</li>
+                            <li class="chip caption-1">State architecture</li>
+                            <li class="chip caption-1">Performance tuning</li>
+                        </ul>
+                    </article>
+
+                    <article class="card reveal" style="--d:240ms">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-cloud-up"/></svg></span>
+                        <h3 class="heading-6" data-i18n="cat_devops">DevOps and cloud</h3>
+                        <ul class="chips">
+                            <li class="chip caption-1">Docker</li>
+                            <li class="chip caption-1">CI/CD pipelines</li>
+                            <li class="chip caption-1">Nginx</li>
+                            <li class="chip caption-1">Linux and systemd</li>
+                            <li class="chip caption-1">Cloudflare R2 and Tunnels</li>
+                            <li class="chip caption-1">Security hardening</li>
+                        </ul>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- Technical Stack & Competency Matrix -->
-        <section id="skills" class="section">
-            <div class="section-header reveal-up">
-                <span class="section-tag" data-i18n="tech_stack_tag">Competency Matrix</span>
-                <h2 class="section-title" data-i18n="tech_stack_title">Core Technical Stack & Expertise</h2>
-                <p class="section-desc" data-i18n="tech_stack_subtitle">Specialized technologies and architectural patterns implemented across real-world systems.</p>
+        <!-- ───────── Tagline reveal ───────── -->
+        <section class="tagline" aria-label="Tagline">
+            <div class="container">
+                <p class="heading-3 tagline-text" id="tagline" data-i18n="tagline">I build software that runs where it matters: on a server, on a phone, or on a CPU with less than 1 GB of RAM.</p>
             </div>
+        </section>
 
-            <div class="competency-grid">
-                <!-- Backend & Distributed Systems -->
-                <div class="competency-card reveal-up">
-                    <div class="competency-header">
-                        <div class="competency-icon">⚡</div>
-                        <h3 class="competency-title" data-i18n="cat_backend">Backend & Distributed Systems</h3>
-                    </div>
-                    <div class="competency-tags">
-                        <span class="tag-chip">Spring Boot</span>
-                        <span class="tag-chip">Laravel</span>
-                        <span class="tag-chip">Golang</span>
-                        <span class="tag-chip">Python</span>
-                        <span class="tag-chip">REST & gRPC</span>
-                        <span class="tag-chip">PostgreSQL</span>
-                        <span class="tag-chip">MySQL</span>
-                    </div>
-                </div>
+        <!-- ───────── Projects ───────── -->
+        <section class="section" id="projects" aria-labelledby="projects-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <p class="eyebrow caption-3" data-i18n="projects_tag">Projects</p>
+                    <h2 class="heading-3" id="projects-title" data-i18n="projects_title">Selected projects</h2>
+                    <p class="body-3 muted" data-i18n="projects_sub">Live products, open models, and open source tools.</p>
+                </header>
 
-                <!-- Autonomous AI & Automation -->
-                <div class="competency-card reveal-up delay-100">
-                    <div class="competency-header">
-                        <div class="competency-icon">🤖</div>
-                        <h3 class="competency-title" data-i18n="cat_ai">Autonomous AI & Automation</h3>
-                    </div>
-                    <div class="competency-tags">
-                        <span class="tag-chip">Hermes Agent</span>
-                        <span class="tag-chip">Google Antigravity</span>
-                        <span class="tag-chip">N8N Workflows</span>
-                        <span class="tag-chip">LLM Automation</span>
-                        <span class="tag-chip">Multi-Agent Systems</span>
-                        <span class="tag-chip">Computer Vision</span>
-                    </div>
-                </div>
+                <div class="grid grid-3">
+                    <!-- Loker Merah Putih -->
+                    <article class="card project reveal">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-briefcase"/></svg></span>
+                        <div class="project-meta">
+                            <span class="badge caption-3" data-i18n="loker_badge">AI agent crawler</span>
+                            <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span data-i18n="live">Live</span></span>
+                        </div>
+                        <h3 class="heading-6">Loker Merah Putih</h3>
+                        <p class="body-6 muted project-desc" data-i18n="loker_desc">A job aggregator where autonomous Hermes agents crawl, normalize, and sync listings from many channels.</p>
+                        <a class="project-link button-sm" href="https://loker.luqni.my.id" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="open_app">Open app</span>
+                            <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </article>
 
-                <!-- Modern Web & Architecture -->
-                <div class="competency-card reveal-up delay-200">
-                    <div class="competency-header">
-                        <div class="competency-icon">🌐</div>
-                        <h3 class="competency-title" data-i18n="cat_frontend">Web & Progressive Web Apps</h3>
-                    </div>
-                    <div class="competency-tags">
-                        <span class="tag-chip">Progressive Web Apps</span>
-                        <span class="tag-chip">JavaScript (ESNext)</span>
-                        <span class="tag-chip">Responsive UX</span>
-                        <span class="tag-chip">State Architecture</span>
-                        <span class="tag-chip">Performance Optimization</span>
-                    </div>
-                </div>
+                    <!-- FastingMate -->
+                    <article class="card project reveal" style="--d:80ms">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-moon-stars"/></svg></span>
+                        <div class="project-meta">
+                            <span class="badge caption-3" data-i18n="fm_badge">Progressive web app</span>
+                            <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span data-i18n="live">Live</span></span>
+                        </div>
+                        <h3 class="heading-6">FastingMate</h3>
+                        <p class="body-6 muted project-desc" data-i18n="fm_desc">A progressive web app that helps Muslim women track Ramadan fasting debts (qadha), plan make up days, and calculate fidyah.</p>
+                        <a class="project-link button-sm" href="https://fastingmate.my.id" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="open_app">Open app</span>
+                            <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </article>
 
-                <!-- DevOps & Cloud Systems -->
-                <div class="competency-card reveal-up delay-300">
-                    <div class="competency-header">
-                        <div class="competency-icon">🛠️</div>
-                        <h3 class="competency-title" data-i18n="cat_devops">DevOps & Cloud Infrastructure</h3>
-                    </div>
-                    <div class="competency-tags">
-                        <span class="tag-chip">Docker</span>
-                        <span class="tag-chip">CI/CD Pipelines</span>
-                        <span class="tag-chip">Nginx</span>
-                        <span class="tag-chip">Linux Administration</span>
-                        <span class="tag-chip">Cloudflare / DNS</span>
-                        <span class="tag-chip">Security Hardening</span>
-                    </div>
+                    <!-- Qanaah -->
+                    <article class="card project reveal" style="--d:160ms">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-coins"/></svg></span>
+                        <div class="project-meta">
+                            <span class="badge caption-3" data-i18n="qn_badge">Open source finance</span>
+                            <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span data-i18n="live">Live</span></span>
+                        </div>
+                        <h3 class="heading-6">Qanaah</h3>
+                        <p class="body-6 muted project-desc" data-i18n="qn_desc">An open source family budgeting app that keeps expense tracking simple and your data private.</p>
+                        <a class="project-link button-sm" href="https://qonaah.luqni.my.id" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="open_app">Open app</span>
+                            <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- Quran Mind Map -->
+                    <article class="card project reveal">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-tree"/></svg></span>
+                        <div class="project-meta">
+                            <span class="badge caption-3" data-i18n="qm_badge">Cognitive mapping</span>
+                            <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span data-i18n="live">Live</span></span>
+                        </div>
+                        <h3 class="heading-6">Quran Mind Map</h3>
+                        <p class="body-6 muted project-desc" data-i18n="qm_desc">A visual map of the themes of the Quran, built as structured roadmaps for students and academics.</p>
+                        <a class="project-link button-sm" href="https://quranmap.luqni.my.id" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="open_app">Open app</span>
+                            <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- Akal Edge LLM -->
+                    <article class="card project reveal" style="--d:80ms">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-cpu"/></svg></span>
+                        <div class="project-meta">
+                            <span class="badge caption-3" data-i18n="ak_badge">Edge AI model</span>
+                            <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span data-i18n="open">Open</span></span>
+                        </div>
+                        <h3 class="heading-6">Akal Edge LLM</h3>
+                        <p class="body-6 muted project-desc" data-i18n="ak_desc">A compact Indonesian language model quantized to GGUF Q4_K_M at 762 MB. It runs on a standard CPU with under 1 GB of RAM and needs no GPU.</p>
+                        <a class="project-link button-sm" href="https://huggingface.co/akal-lm/Akal-1B-GGUF" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="open_hf">View on Hugging Face</span>
+                            <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- Antigravity Telegram Bridge -->
+                    <article class="card project reveal" style="--d:160ms">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-terminal"/></svg></span>
+                        <div class="project-meta">
+                            <span class="badge caption-3" data-i18n="br_badge">Open source tool</span>
+                            <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span data-i18n="open">Open</span></span>
+                        </div>
+                        <h3 class="heading-6">Antigravity Telegram Bridge</h3>
+                        <p class="body-6 muted project-desc" data-i18n="br_desc">A remote control for the Google Antigravity CLI over Telegram, with inline approval buttons, a dry run plan mode, and a 180 second fail secure timeout.</p>
+                        <a class="project-link button-sm" href="https://github.com/luqni/antigravity-telegram-bridge" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="open_gh">View on GitHub</span>
+                            <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- Featured Projects Showcase -->
-        <section id="projects" class="section">
-            <div class="section-header reveal-up">
-                <span class="section-tag" data-i18n="featured_projects_tag">Selected Portfolio</span>
-                <h2 class="section-title" data-i18n="featured_projects_title">Featured Engineering Projects</h2>
-                <p class="section-desc" data-i18n="featured_projects_subtitle">Production systems, progressive web applications, and autonomous multi-agent pipelines.</p>
-            </div>
-
-            <div class="projects-grid">
-                <!-- 1. Loker Merah Putih -->
-                <article class="project-card reveal-up">
-                    <div>
-                        <div class="project-meta-bar">
-                            <span class="project-badge" data-i18n="loker_badge">AI AGENT CRAWLER</span>
-                            <span class="project-status">
-                                <span class="status-indicator-live"></span>
-                                <span data-i18n="status_live">Production Live</span>
-                            </span>
-                        </div>
-
-                        <div class="project-header">
-                            <div class="project-glyph">💼</div>
-                            <div class="project-title-wrap">
-                                <h3 class="project-title">Loker Merah Putih</h3>
-                            </div>
-                        </div>
-
-                        <p class="project-desc" data-i18n="loker_merah_putih_desc">
-                            An intelligent job aggregator powered by autonomous Hermes AI agent crawlers that scrape, normalize, and continuously synchronize career listings across diverse channels.
-                        </p>
-
-                        <div class="project-tags">
-                            <span class="project-tag">Hermes AI Agent</span>
-                            <span class="project-tag">Job Aggregator</span>
-                            <span class="project-tag">Autonomous Crawler</span>
+        <!-- ───────── Contact ───────── -->
+        <section class="section contact" id="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <div class="cloud-cta reveal">
+                    <div class="cloud-shape cloud-shape-wide" aria-hidden="true">
+                        <span class="cs cs-base"></span>
+                        <span class="cs cs-a"></span>
+                        <span class="cs cs-b"></span>
+                        <span class="cs cs-c"></span>
+                        <span class="cs cs-d"></span>
+                    </div>
+                    <div class="cta-content">
+                        <h2 class="heading-3 cta-title" id="contact-title" data-i18n="cta_title">Have a system to build?</h2>
+                        <p class="body-3 muted cta-sub" data-i18n="cta_sub">From high traffic backends to autonomous AI workflows, tell me what you are building.</p>
+                        <div class="hero-actions cta-actions">
+                            <a class="btn btn-primary button-md" href="https://linkedin.com/in/muhammad-luqni-baehaqi" target="_blank" rel="noopener noreferrer">
+                                <svg class="icon"><use href="#i-linkedin"/></svg>
+                                <span data-i18n="cta_linkedin">Connect on LinkedIn</span>
+                            </a>
+                            <a class="btn btn-soft button-md" href="mailto:mluqnibaehaqi@gmail.com">
+                                <svg class="icon"><use href="#i-envelope"/></svg>
+                                <span data-i18n="cta_mail">Send an email</span>
+                            </a>
                         </div>
                     </div>
-
-                    <a href="https://loker.luqni.my.id" target="_blank" rel="noopener noreferrer" class="project-action-link">
-                        <span data-i18n="visit_project">Launch Application</span>
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="7" y1="17" x2="17" y2="7"></line>
-                            <polyline points="7 7 17 7 17 17"></polyline>
-                        </svg>
-                    </a>
-                </article>
-
-                <!-- 2. FastingMate -->
-                <article class="project-card reveal-up delay-100">
-                    <div>
-                        <div class="project-meta-bar">
-                            <span class="project-badge" data-i18n="fastingmate_badge">PWA & PRODUCTIVITY</span>
-                            <span class="project-status">
-                                <span class="status-indicator-live"></span>
-                                <span data-i18n="status_live">Production Live</span>
-                            </span>
-                        </div>
-
-                        <div class="project-header">
-                            <div class="project-glyph">🌙</div>
-                            <div class="project-title-wrap">
-                                <h3 class="project-title">FastingMate</h3>
-                            </div>
-                        </div>
-
-                        <p class="project-desc" data-i18n="fastingmate_desc">
-                            A modern Progressive Web Application engineered for Muslim women to manage Ramadan fasting debts (Qadha) with peace of mind, custom scheduling, and automatic Fidyah calculations.
-                        </p>
-
-                        <div class="project-tags">
-                            <span class="project-tag">Progressive Web App</span>
-                            <span class="project-tag">Fidyah Engine</span>
-                            <span class="project-tag">Productivity</span>
-                        </div>
-                    </div>
-
-                    <a href="https://fastingmate.my.id" target="_blank" rel="noopener noreferrer" class="project-action-link">
-                        <span data-i18n="visit_project">Launch Application</span>
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="7" y1="17" x2="17" y2="7"></line>
-                            <polyline points="7 7 17 7 17 17"></polyline>
-                        </svg>
-                    </a>
-                </article>
-
-                <!-- 3. Qanaah -->
-                <article class="project-card reveal-up delay-200">
-                    <div>
-                        <div class="project-meta-bar">
-                            <span class="project-badge" data-i18n="qanaah_badge">OPEN SOURCE FINANCE</span>
-                            <span class="project-status">
-                                <span class="status-indicator-live"></span>
-                                <span data-i18n="status_live">Production Live</span>
-                            </span>
-                        </div>
-
-                        <div class="project-header">
-                            <div class="project-glyph">🤲</div>
-                            <div class="project-title-wrap">
-                                <h3 class="project-title">Qanaah</h3>
-                            </div>
-                        </div>
-
-                        <p class="project-desc" data-i18n="qanaah_desc">
-                            A lightweight, privacy-focused open-source financial management application designed for intuitive family expense tracking and transparent budgeting.
-                        </p>
-
-                        <div class="project-tags">
-                            <span class="project-tag">Family Budgeting</span>
-                            <span class="project-tag">Open Source</span>
-                            <span class="project-tag">Progressive Web App</span>
-                        </div>
-                    </div>
-
-                    <a href="https://qonaah.luqni.my.id" target="_blank" rel="noopener noreferrer" class="project-action-link">
-                        <span data-i18n="visit_project">Launch Application</span>
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="7" y1="17" x2="17" y2="7"></line>
-                            <polyline points="7 7 17 7 17 17"></polyline>
-                        </svg>
-                    </a>
-                </article>
-
-                <!-- 4. Quran Mind Map -->
-                <article class="project-card reveal-up delay-300">
-                    <div>
-                        <div class="project-meta-bar">
-                            <span class="project-badge" data-i18n="demipena_badge">COGNITIVE MAPPING</span>
-                            <span class="project-status">
-                                <span class="status-indicator-live"></span>
-                                <span data-i18n="status_live">Production Live</span>
-                            </span>
-                        </div>
-
-                        <div class="project-header">
-                            <div class="project-glyph">✒️</div>
-                            <div class="project-title-wrap">
-                                <h3 class="project-title">Quran Mind Map</h3>
-                            </div>
-                        </div>
-
-                        <p class="project-desc" data-i18n="demipena_desc">
-                            An innovative digital platform that visualizes the thematic hierarchy of the Holy Quran into structured mental roadmaps for academics and students.
-                        </p>
-
-                        <div class="project-tags">
-                            <span class="project-tag">Hierarchical Mapping</span>
-                            <span class="project-tag">Cognitive Roadmap</span>
-                            <span class="project-tag">Islamic Technology</span>
-                        </div>
-                    </div>
-
-                    <a href="https://quranmap.luqni.my.id" target="_blank" rel="noopener noreferrer" class="project-action-link">
-                        <span data-i18n="visit_project">Launch Application</span>
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="7" y1="17" x2="17" y2="7"></line>
-                            <polyline points="7 7 17 7 17 17"></polyline>
-                        </svg>
-                    </a>
-                </article>
-            </div>
-        </section>
-
-        <!-- Call to Action Banner -->
-        <section class="section reveal-up">
-            <div class="cta-banner">
-                <h2 data-i18n="cta_title">Ready to build something extraordinary?</h2>
-                <p data-i18n="cta_desc">
-                    From high-concurrency backend services to autonomous AI workflows—let's discuss how we can turn your vision into reliable, production-ready software.
-                </p>
-                <div class="cta-buttons">
-                    <a href="https://linkedin.com/in/muhammad-luqni-baehaqi" target="_blank" rel="noopener noreferrer" class="btn btn-primary"
-                        data-i18n="contact_linkedin">Connect on LinkedIn</a>
-                    <a href="mailto:mluqnibaehaqi@gmail.com" class="btn btn-outline"
-                        data-i18n="contact_email">Send Direct Email</a>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container footer-content">
-            <p class="footer-copy" data-i18n="footer_rights">&copy; 2026 Muhammad Luqni Baehaqi. Crafted with precision & performance.</p>
-            <div class="footer-links">
-                <a href="https://linkedin.com/in/muhammad-luqni-baehaqi" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
-                <a href="https://github.com/luqni" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
-                <a href="mailto:mluqnibaehaqi@gmail.com" class="footer-link">Email</a>
-            </div>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="caption-2 muted" data-i18n="footer_copy">© 2026 Muhammad Luqni Baehaqi. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a class="footer-link caption-1" href="https://github.com/luqni" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-github"/></svg>GitHub</a></li>
+                <li><a class="footer-link caption-1" href="https://linkedin.com/in/muhammad-luqni-baehaqi" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+                <li><a class="footer-link caption-1" href="https://huggingface.co/akal-lm" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-cpu"/></svg>Hugging Face</a></li>
+                <li><a class="footer-link caption-1" href="mailto:mluqnibaehaqi@gmail.com"><svg class="icon"><use href="#i-envelope"/></svg>Email</a></li>
+            </ul>
         </div>
     </footer>
 
-    <!-- Bootstrap Script with Timestamp Cache-Busting -->
-    <script>
-        (function() {
-            var script = document.createElement('script');
-            script.src = 'script.js?v=' + Date.now();
-            document.head.appendChild(script);
-        })();
-    </script>
+    <script src="script.js?v=4.0" defer></script>
 </body>
 
 </html>
