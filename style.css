@@ -34,6 +34,7 @@
     --s-900: 96px;
 
     /* radius scale (Tailwind) */
+    --r-lg: 8px;
     --r-2xl: 16px;
     --r-3xl: 24px;
     --r-4xl: 32px;
@@ -453,6 +454,7 @@ button {
 .menu-open .mobile-link:nth-child(1) { transition-delay: 60ms; }
 .menu-open .mobile-link:nth-child(2) { transition-delay: 120ms; }
 .menu-open .mobile-link:nth-child(3) { transition-delay: 180ms; }
+.menu-open .mobile-link:nth-child(4) { transition-delay: 240ms; }
 
 /* ─────────────────────────────────────────────────────────
    7. BUTTONS
@@ -902,6 +904,55 @@ button {
     transform: scale(0.98) translateY(1px);
 }
 
+/* featured highlight card (Akal suite) */
+.highlight-card {
+    margin-bottom: var(--s-500);
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: var(--s-500);
+}
+
+.highlight-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--s-200);
+}
+
+.highlight-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s-200);
+    margin-top: var(--s-100);
+}
+
+.highlight-actions .btn {
+    padding: var(--s-75) var(--s-200);
+}
+
+.highlight-stats {
+    display: grid;
+    gap: var(--s-200);
+}
+
+.stat-well {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-50);
+    padding: var(--s-300);
+    border-radius: var(--r-3xl);
+    background: var(--surface);
+    box-shadow: var(--well);
+}
+
+.os-grid {
+    margin-top: var(--s-200);
+}
+
 /* ─────────────────────────────────────────────────────────
    10. TAGLINE REVEAL
    ───────────────────────────────────────────────────────── */
@@ -957,7 +1008,11 @@ button {
 }
 
 .cta-sub {
-    max-width: 480px;
+    max-width: 560px;
+}
+
+.cta-chips {
+    justify-content: center;
 }
 
 .cta-actions {
@@ -1011,6 +1066,7 @@ button {
    ───────────────────────────────────────────────────────── */
 @media (max-width: 1023px) {
     .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .highlight-grid { grid-template-columns: minmax(0, 1fr); gap: var(--s-400); }
 }
 
 @media (max-width: 899px) {
@@ -1057,6 +1113,9 @@ button {
 
     .card { padding: var(--s-700) var(--s-300) var(--s-300); }
     .bubble { left: var(--s-300); }
+    .stat-well { padding: var(--s-200); border-radius: var(--r-lg); }
+    .highlight-actions { flex-direction: column; align-items: stretch; width: 100%; }
+    .highlight-actions .btn { width: 100%; }
 
     .cta-content { padding: var(--s-900) var(--s-200) var(--s-600); }
 

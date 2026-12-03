@@ -12,7 +12,7 @@
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://luqni.my.id/">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet" href="style.css?v=4.0">
+    <link rel="stylesheet" href="style.css?v=4.1">
 
     <!-- Apply saved theme before first paint -->
     <script>
@@ -102,6 +102,7 @@
 
         <nav class="nav-links" aria-label="Primary">
             <a class="nav-link title-4" href="#skills" data-section="skills" data-i18n="nav_skills">Skills</a>
+            <a class="nav-link title-4" href="#opensource" data-section="opensource" data-i18n="nav_opensource">AI & Agents</a>
             <a class="nav-link title-4" href="#projects" data-section="projects" data-i18n="nav_projects">Projects</a>
             <a class="nav-link title-4" href="#contact" data-section="contact" data-i18n="nav_contact">Contact</a>
         </nav>
@@ -122,6 +123,7 @@
     <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
         <nav class="mobile-menu-inner" aria-label="Mobile">
             <a class="mobile-link heading-4" href="#skills" data-i18n="nav_skills">Skills</a>
+            <a class="mobile-link heading-4" href="#opensource" data-i18n="nav_opensource">AI & Agents</a>
             <a class="mobile-link heading-4" href="#projects" data-i18n="nav_projects">Projects</a>
             <a class="mobile-link heading-4" href="#contact" data-i18n="nav_contact">Contact</a>
         </nav>
@@ -151,13 +153,13 @@
                     <p class="body-3 hero-sub reveal" style="--d:160ms" data-i18n="hero_sub">I'm Luqni, a software engineer who designs distributed backends, edge AI models, and autonomous agent workflows that keep running in production.</p>
 
                     <div class="hero-actions reveal" style="--d:240ms">
-                        <a class="btn btn-primary button-md" href="#projects">
-                            <span data-i18n="cta_projects">See my projects</span>
+                        <a class="btn btn-primary button-md" href="#opensource">
+                            <span data-i18n="cta_projects">Explore AI & projects</span>
                             <svg class="icon"><use href="#i-arrow-down"/></svg>
                         </a>
-                        <a class="btn btn-soft button-md" href="mailto:mluqnibaehaqi@gmail.com">
+                        <a class="btn btn-soft button-md" href="#contact">
                             <svg class="icon"><use href="#i-envelope"/></svg>
-                            <span data-i18n="cta_email">Email me</span>
+                            <span data-i18n="cta_collaborate">Start a project</span>
                         </a>
                     </div>
                 </div>
@@ -189,16 +191,16 @@
             <div class="container">
                 <ul class="proof reveal" style="--d:300ms">
                     <li class="proof-item">
+                        <span class="heading-4 proof-value">3,400+</span>
+                        <span class="body-6 proof-label" data-i18n="proof_1">Downloads across open Akal edge AI models, and growing</span>
+                    </li>
+                    <li class="proof-item">
+                        <span class="heading-4 proof-value">5+</span>
+                        <span class="body-6 proof-label" data-i18n="proof_2">Open source AI agent systems shipped on GitHub</span>
+                    </li>
+                    <li class="proof-item">
                         <span class="heading-4 proof-value">4</span>
-                        <span class="body-6 proof-label" data-i18n="proof_1">Platforms live in production</span>
-                    </li>
-                    <li class="proof-item">
-                        <span class="heading-4 proof-value">762 MB</span>
-                        <span class="body-6 proof-label" data-i18n="proof_2">Edge language model that runs on a standard CPU</span>
-                    </li>
-                    <li class="proof-item">
-                        <span class="heading-4 proof-value">24/7</span>
-                        <span class="body-6 proof-label" data-i18n="proof_3">Automated health checks on iClean Plus</span>
+                        <span class="body-6 proof-label" data-i18n="proof_3">Production web platforms actively serving users</span>
                     </li>
                 </ul>
             </div>
@@ -240,6 +242,7 @@
                             <li class="chip caption-1">LoRA fine tuning</li>
                             <li class="chip caption-1">Model Context Protocol</li>
                             <li class="chip caption-1">RAG pipelines</li>
+                            <li class="chip caption-1">CrewAI</li>
                             <li class="chip caption-1">Hermes Agent</li>
                             <li class="chip caption-1">Google Antigravity</li>
                             <li class="chip caption-1">n8n</li>
@@ -281,16 +284,165 @@
             </div>
         </section>
 
+        <!-- ───────── Open Source AI & Agents ───────── -->
+        <section class="section" id="opensource" aria-labelledby="opensource-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <p class="eyebrow caption-3" data-i18n="os_tag">Open source AI</p>
+                    <h2 class="heading-3" id="opensource-title" data-i18n="os_title">Open models and agent systems</h2>
+                    <p class="body-3 muted" data-i18n="os_sub">Proven code and quantized models built in the open, ready to adapt for your team.</p>
+                </header>
+
+                <!-- Featured Highlight: Akal Edge AI Suite -->
+                <article class="card highlight-card reveal">
+                    <span class="bubble"><svg class="icon icon-lg"><use href="#i-brain"/></svg></span>
+                    <div class="highlight-grid">
+                        <div class="highlight-copy">
+                            <div class="project-meta">
+                                <span class="badge caption-3" data-i18n="akal_suite_badge">Featured AI ecosystem</span>
+                                <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span data-i18n="akal_growing">3,400+ downloads and growing</span></span>
+                            </div>
+                            <h3 class="heading-4" data-i18n="akal_suite_title">Akal Edge AI Model Suite</h3>
+                            <p class="body-3 muted" data-i18n="akal_suite_desc">A family of compact Indonesian and domain language models quantized to GGUF (762 MB for Akal 1B). Built to run fast on standard CPUs under 1 GB of RAM with zero GPU bills, keeping company data fully private on your own servers.</p>
+                            <ul class="chips">
+                                <li class="chip caption-1">Akal 1B GGUF (2,000+)</li>
+                                <li class="chip caption-1">Akal Embed GGUF</li>
+                                <li class="chip caption-1">Akal Rerank GGUF</li>
+                                <li class="chip caption-1">Akal Islamic 1B</li>
+                                <li class="chip caption-1">Akal Nano 270M</li>
+                            </ul>
+                            <div class="highlight-actions">
+                                <a class="btn btn-primary button-sm" href="https://huggingface.co/akal-lm" target="_blank" rel="noopener noreferrer">
+                                    <span data-i18n="open_hf">View on Hugging Face</span>
+                                    <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+                                </a>
+                                <a class="btn btn-soft button-sm" href="#contact">
+                                    <span data-i18n="akal_cta_partner">Deploy private AI</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="highlight-stats">
+                            <div class="stat-well">
+                                <span class="heading-4 proof-value">3,400+</span>
+                                <span class="body-6 muted" data-i18n="akal_stat_total">Total Hugging Face downloads across 5 open Akal models</span>
+                            </div>
+                            <div class="stat-well">
+                                <span class="heading-4 proof-value">2,000+</span>
+                                <span class="body-6 muted" data-i18n="akal_stat_1b">Downloads on Akal 1B GGUF alone, climbing daily</span>
+                            </div>
+                            <div class="stat-well">
+                                <span class="heading-4 proof-value">762 MB</span>
+                                <span class="body-6 muted" data-i18n="akal_stat_ram">Q4_K_M footprint running on CPU under 1 GB RAM</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="grid grid-3 os-grid">
+                    <!-- Antigravity Telegram Bridge -->
+                    <article class="card project reveal">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-terminal"/></svg></span>
+                        <div class="project-meta">
+                            <span class="badge caption-3" data-i18n="br_badge">Agent remote control</span>
+                            <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span data-i18n="br_stat">11 GitHub stars</span></span>
+                        </div>
+                        <h3 class="heading-6">Antigravity Telegram Bridge</h3>
+                        <p class="body-6 muted project-desc" data-i18n="br_desc">A remote control for the Google Antigravity CLI over Telegram, with inline approval buttons, a dry run plan mode, and a 180 second fail secure timeout.</p>
+                        <a class="project-link button-sm" href="https://github.com/luqni/antigravity-telegram-bridge" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="open_gh">View on GitHub</span>
+                            <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- Shifr Shield (MCP Gateway) -->
+                    <article class="card project reveal" style="--d:80ms">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-database"/></svg></span>
+                        <div class="project-meta">
+                            <span class="badge caption-3" data-i18n="mcp_badge">Zero trust AI firewall</span>
+                            <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span data-i18n="open">Open</span></span>
+                        </div>
+                        <h3 class="heading-6">Shifr Shield (MCP Gateway)</h3>
+                        <p class="body-6 muted project-desc" data-i18n="mcp_desc">Managed Model Context Protocol gateway sitting between LLM agents and databases, enforcing read only SQL, table whitelists, PII masking, and audit logs.</p>
+                        <a class="project-link button-sm" href="https://github.com/luqni/poc-mcp-101" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="open_gh">View on GitHub</span>
+                            <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- Virtual Office (Mission Control 101) -->
+                    <article class="card project reveal" style="--d:160ms">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-robot"/></svg></span>
+                        <div class="project-meta">
+                            <span class="badge caption-3" data-i18n="mc_badge">Multi agent pipeline</span>
+                            <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span data-i18n="open">Open</span></span>
+                        </div>
+                        <h3 class="heading-6">Virtual Office (Mission Control)</h3>
+                        <p class="body-6 muted project-desc" data-i18n="mc_desc">Autonomous software engineering team over Telegram where Researcher, Developer, and QA agents coordinate specs, modular code, and security audits with persistent memory.</p>
+                        <a class="project-link button-sm" href="https://github.com/luqni/mission-controll-101" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="open_gh">View on GitHub</span>
+                            <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- Hawkeye AI Pentest -->
+                    <article class="card project reveal">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-cpu"/></svg></span>
+                        <div class="project-meta">
+                            <span class="badge caption-3" data-i18n="hk_badge">Agentic security</span>
+                            <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span>CrewAI</span></span>
+                        </div>
+                        <h3 class="heading-6">Hawkeye AI Pentest</h3>
+                        <p class="body-6 muted project-desc" data-i18n="hk_desc">Automated red team penetration testing workflow powered by CrewAI and Gemini agents for port reconnaissance, XSS and SQLi surface analysis, and markdown reporting.</p>
+                        <a class="project-link button-sm" href="https://github.com/luqni/auto-pentest-with-crewai" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="open_gh">View on GitHub</span>
+                            <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- Hermes Job Crawler -->
+                    <article class="card project reveal" style="--d:80ms">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-briefcase"/></svg></span>
+                        <div class="project-meta">
+                            <span class="badge caption-3" data-i18n="hc_badge">Autonomous crawler</span>
+                            <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span data-i18n="live">Live</span></span>
+                        </div>
+                        <h3 class="heading-6">Hermes Job Crawler</h3>
+                        <p class="body-6 muted project-desc" data-i18n="hc_desc">Headless Hermes agent pipeline that crawls, normalizes, and deduplicates Indonesian job listings across channels, powering Loker Merah Putih in production.</p>
+                        <a class="project-link button-sm" href="https://github.com/luqni/hermes-agent-get-loker" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="open_gh">View on GitHub</span>
+                            <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- Akal Embed & Rerank GGUF -->
+                    <article class="card project reveal" style="--d:160ms">
+                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-cloud-up"/></svg></span>
+                        <div class="project-meta">
+                            <span class="badge caption-3" data-i18n="er_badge">Local CPU RAG</span>
+                            <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span data-i18n="er_stat">830+ downloads</span></span>
+                        </div>
+                        <h3 class="heading-6">Akal Embed and Rerank GGUF</h3>
+                        <p class="body-6 muted project-desc" data-i18n="er_desc">Paired GGUF embedding and cross encoder reranker models for private semantic search and document retrieval on standard CPUs with zero external API calls.</p>
+                        <a class="project-link button-sm" href="https://huggingface.co/akal-lm/Akal-Embed-GGUF" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="open_hf">View on Hugging Face</span>
+                            <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <!-- ───────── Projects ───────── -->
         <section class="section" id="projects" aria-labelledby="projects-title">
             <div class="container">
                 <header class="section-head reveal">
-                    <p class="eyebrow caption-3" data-i18n="projects_tag">Projects</p>
-                    <h2 class="heading-3" id="projects-title" data-i18n="projects_title">Selected projects</h2>
-                    <p class="body-3 muted" data-i18n="projects_sub">Live products, open models, and open source tools.</p>
+                    <p class="eyebrow caption-3" data-i18n="projects_tag">Production</p>
+                    <h2 class="heading-3" id="projects-title" data-i18n="projects_title">Live platforms in the wild</h2>
+                    <p class="body-3 muted" data-i18n="projects_sub">Consumer and community web applications running reliably in production.</p>
                 </header>
 
-                <div class="grid grid-3">
+                <div class="grid grid-2">
                     <!-- Loker Merah Putih -->
                     <article class="card project reveal">
                         <span class="bubble"><svg class="icon icon-lg"><use href="#i-briefcase"/></svg></span>
@@ -322,7 +474,7 @@
                     </article>
 
                     <!-- Qanaah -->
-                    <article class="card project reveal" style="--d:160ms">
+                    <article class="card project reveal">
                         <span class="bubble"><svg class="icon icon-lg"><use href="#i-coins"/></svg></span>
                         <div class="project-meta">
                             <span class="badge caption-3" data-i18n="qn_badge">Open source finance</span>
@@ -337,7 +489,7 @@
                     </article>
 
                     <!-- Quran Mind Map -->
-                    <article class="card project reveal">
+                    <article class="card project reveal" style="--d:80ms">
                         <span class="bubble"><svg class="icon icon-lg"><use href="#i-tree"/></svg></span>
                         <div class="project-meta">
                             <span class="badge caption-3" data-i18n="qm_badge">Cognitive mapping</span>
@@ -347,36 +499,6 @@
                         <p class="body-6 muted project-desc" data-i18n="qm_desc">A visual map of the themes of the Quran, built as structured roadmaps for students and academics.</p>
                         <a class="project-link button-sm" href="https://quranmap.luqni.my.id" target="_blank" rel="noopener noreferrer">
                             <span data-i18n="open_app">Open app</span>
-                            <svg class="icon"><use href="#i-arrow-up-right"/></svg>
-                        </a>
-                    </article>
-
-                    <!-- Akal Edge LLM -->
-                    <article class="card project reveal" style="--d:80ms">
-                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-cpu"/></svg></span>
-                        <div class="project-meta">
-                            <span class="badge caption-3" data-i18n="ak_badge">Edge AI model</span>
-                            <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span data-i18n="open">Open</span></span>
-                        </div>
-                        <h3 class="heading-6">Akal Edge LLM</h3>
-                        <p class="body-6 muted project-desc" data-i18n="ak_desc">A compact Indonesian language model quantized to GGUF Q4_K_M at 762 MB. It runs on a standard CPU with under 1 GB of RAM and needs no GPU.</p>
-                        <a class="project-link button-sm" href="https://huggingface.co/akal-lm/Akal-1B-GGUF" target="_blank" rel="noopener noreferrer">
-                            <span data-i18n="open_hf">View on Hugging Face</span>
-                            <svg class="icon"><use href="#i-arrow-up-right"/></svg>
-                        </a>
-                    </article>
-
-                    <!-- Antigravity Telegram Bridge -->
-                    <article class="card project reveal" style="--d:160ms">
-                        <span class="bubble"><svg class="icon icon-lg"><use href="#i-terminal"/></svg></span>
-                        <div class="project-meta">
-                            <span class="badge caption-3" data-i18n="br_badge">Open source tool</span>
-                            <span class="live caption-4"><span class="status-dot" aria-hidden="true"></span><span data-i18n="open">Open</span></span>
-                        </div>
-                        <h3 class="heading-6">Antigravity Telegram Bridge</h3>
-                        <p class="body-6 muted project-desc" data-i18n="br_desc">A remote control for the Google Antigravity CLI over Telegram, with inline approval buttons, a dry run plan mode, and a 180 second fail secure timeout.</p>
-                        <a class="project-link button-sm" href="https://github.com/luqni/antigravity-telegram-bridge" target="_blank" rel="noopener noreferrer">
-                            <span data-i18n="open_gh">View on GitHub</span>
                             <svg class="icon"><use href="#i-arrow-up-right"/></svg>
                         </a>
                     </article>
@@ -396,16 +518,21 @@
                         <span class="cs cs-d"></span>
                     </div>
                     <div class="cta-content">
-                        <h2 class="heading-3 cta-title" id="contact-title" data-i18n="cta_title">Have a system to build?</h2>
-                        <p class="body-3 muted cta-sub" data-i18n="cta_sub">From high traffic backends to autonomous AI workflows, tell me what you are building.</p>
+                        <h2 class="heading-3 cta-title" id="contact-title" data-i18n="cta_title">Have an AI or backend project in mind?</h2>
+                        <p class="body-3 muted cta-sub" data-i18n="cta_sub">I partner with founders and engineering teams to ship custom AI agents, private edge models, MCP gateways, and scalable backends.</p>
+                        <ul class="chips cta-chips">
+                            <li class="chip caption-1" data-i18n="cta_scope_1">Custom AI agents and automation</li>
+                            <li class="chip caption-1" data-i18n="cta_scope_2">Private on premise edge AI</li>
+                            <li class="chip caption-1" data-i18n="cta_scope_3">Full stack backend systems</li>
+                        </ul>
                         <div class="hero-actions cta-actions">
-                            <a class="btn btn-primary button-md" href="https://linkedin.com/in/muhammad-luqni-baehaqi" target="_blank" rel="noopener noreferrer">
+                            <a class="btn btn-primary button-md" href="mailto:mluqnibaehaqi@gmail.com?subject=Project%20Collaboration%20Inquiry">
+                                <svg class="icon"><use href="#i-envelope"/></svg>
+                                <span data-i18n="cta_mail">Start a project via email</span>
+                            </a>
+                            <a class="btn btn-soft button-md" href="https://linkedin.com/in/muhammad-luqni-baehaqi" target="_blank" rel="noopener noreferrer">
                                 <svg class="icon"><use href="#i-linkedin"/></svg>
                                 <span data-i18n="cta_linkedin">Connect on LinkedIn</span>
-                            </a>
-                            <a class="btn btn-soft button-md" href="mailto:mluqnibaehaqi@gmail.com">
-                                <svg class="icon"><use href="#i-envelope"/></svg>
-                                <span data-i18n="cta_mail">Send an email</span>
                             </a>
                         </div>
                     </div>
@@ -426,7 +553,7 @@
         </div>
     </footer>
 
-    <script src="script.js?v=4.0" defer></script>
+    <script src="script.js?v=4.1" defer></script>
 </body>
 
 </html>
