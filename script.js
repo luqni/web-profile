@@ -370,7 +370,10 @@ function initAkalChatbot() {
 
     const formatReply = (text) => {
         let html = escapeHtml(text)
-            .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+            .replace(/(^|\n)[*-]\s+/g, '$1• ')
+            .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+            .replace(/\*([^*]+)\*/g, '<em>$1</em>')
+            .replace(/`([^`]+)`/g, '<code>$1</code>')
             .replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>')
             .replace(/([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})/g, '<a href="mailto:$1">$1</a>');
         return html.replace(/\n/g, '<br>');
@@ -387,6 +390,7 @@ function initAkalChatbot() {
 
     const togglePanel = (open) => {
         panel.hidden = !open;
+        document.body.classList.toggle('chat-open', open);
         fab.setAttribute('aria-expanded', open ? 'true' : 'false');
         if (open) setTimeout(() => input.focus(), 60);
     };

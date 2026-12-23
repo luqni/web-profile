@@ -1216,6 +1216,7 @@ button {
     border-radius: var(--r-3xl);
     box-shadow: var(--elev-card);
     overflow: hidden;
+    overscroll-behavior: contain;
 }
 
 .akal-chat-panel[hidden] {
@@ -1274,7 +1275,11 @@ button {
 
 .akal-chat-messages {
     flex: 1;
+    min-height: 0;
     overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y;
     padding: 14px 16px;
     display: flex;
     flex-direction: column;
@@ -1398,8 +1403,19 @@ button {
 }
 
 @media (max-width: 520px) {
+    body.chat-open {
+        overflow: hidden;
+        touch-action: none;
+    }
+
     .akal-chat-widget {
         right: var(--s-200);
         bottom: var(--s-200);
+    }
+
+    .akal-chat-panel {
+        width: calc(100vw - 32px);
+        height: min(76dvh, 560px);
+        max-height: calc(100dvh - 88px);
     }
 }
