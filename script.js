@@ -87,13 +87,13 @@ const translations = {
         footer_copy: '© 2026 Muhammad Luqni Baehaqi. All rights reserved.',
         chat_fab: 'Ask about Luqni',
         chat_title: 'Luqni\'s AI Assistant',
-        chat_sub: 'Powered by Akal-1B • CV & Portfolio',
+        chat_sub: 'Powered by Akal-1B • Online',
         chat_welcome: 'Hi! I\'m Luqni\'s AI assistant. Ask me about his skills, experience, Akal LM models, live projects, or B2B collaboration.',
         chat_q1: 'Skills?',
         chat_q2: 'Akal Models?',
         chat_q3: 'Projects & Research?',
         chat_q4: 'Collaborate?',
-        chat_placeholder: 'Ask about Luqni\'s CV...'
+        chat_placeholder: 'Ask anything about Luqni...'
     },
     id: {
         title: 'Muhammad Luqni Baehaqi | Software engineer dan arsitek AI',
@@ -178,13 +178,13 @@ const translations = {
         footer_copy: '© 2026 Muhammad Luqni Baehaqi. Seluruh hak cipta dilindungi.',
         chat_fab: 'Tanya tentang Luqni',
         chat_title: 'Asisten Profil Luqni',
-        chat_sub: 'Didukung Akal-1B • CV & Portofolio',
+        chat_sub: 'Didukung Akal-1B • Online',
         chat_welcome: 'Halo! Saya asisten AI profil Luqni. Tanyakan apa saja seputar keahlian, pengalaman, proyek live, model Akal LM, atau kolaborasi B2B.',
         chat_q1: 'Keahlian?',
         chat_q2: 'Model Akal?',
         chat_q3: 'Proyek & Riset?',
         chat_q4: 'Kolaborasi?',
-        chat_placeholder: 'Tanyakan tentang CV Luqni...'
+        chat_placeholder: 'Tanyakan seputar Luqni...'
     }
 };
 
@@ -394,6 +394,31 @@ function initAkalChatbot() {
     fab.addEventListener('click', () => togglePanel(panel.hidden));
     if (closeBtn) closeBtn.addEventListener('click', () => togglePanel(false));
 
+    const typeReply = (el, rawText) => new Promise((resolve) => {
+        const text = String(rawText || '').trim();
+        if (!text || reduceMotion) {
+            el.innerHTML = formatReply(text);
+            messages.scrollTop = messages.scrollHeight;
+            return resolve();
+        }
+        const words = text.split(/(\s+)/);
+        let idx = 0;
+        let acc = '';
+        const step = () => {
+            const chunk = words.slice(idx, idx + 3).join('');
+            acc += chunk;
+            idx += 3;
+            el.innerHTML = formatReply(acc);
+            messages.scrollTop = messages.scrollHeight;
+            if (idx < words.length) {
+                setTimeout(step, 24);
+            } else {
+                resolve();
+            }
+        };
+        step();
+    });
+
     const submitQuestion = async (text) => {
         const q = (text || '').trim();
         if (!q || sendBtn.disabled) return;
@@ -402,7 +427,9 @@ function initAkalChatbot() {
         sendBtn.disabled = true;
 
         const lang = localStorage.getItem('language') || 'en';
-        const typing = appendMsg(lang === 'id' ? 'Akal sedang membaca CV...' : 'Akal is checking CV...', 'bot');
+        const typing = appendMsg('', 'bot');
+        typing.innerHTML = '<span class="akal-typing-dots" aria-label="Typing"><span></span><span></span><span></span></span>';
+        messages.scrollTop = messages.scrollHeight;
         try {
             const res = await fetch(apiEndpoint, {
                 method: 'POST',
@@ -410,7 +437,7 @@ function initAkalChatbot() {
                 body: JSON.stringify({ message: q, lang }),
             });
             const data = await res.json();
-            typing.innerHTML = formatReply(data.reply || (lang === 'id' ? 'Maaf, coba lagi sebentar.' : 'Sorry, please try again.'));
+            await typeReply(typing, data.reply || (lang === 'id' ? 'Maaf, coba lagi sebentar.' : 'Sorry, please try again.'));
         } catch (err) {
             typing.textContent = lang === 'id'
                 ? 'Koneksi ke server Akal-1B sedang sibuk. Silakan hubungi mluqnibaehaqi@gmail.com.'
