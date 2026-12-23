@@ -12,7 +12,7 @@
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://luqni.my.id/">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet" href="style.css?v=4.2">
+    <link rel="stylesheet" href="style.css?v=4.3">
 
     <!-- Apply saved theme before first paint -->
     <script>
@@ -573,7 +573,46 @@
         </div>
     </footer>
 
-    <script src="script.js?v=4.2" defer></script>
+    <!-- ───────── Akal Profile Chatbot (Cloud Clay) ───────── -->
+    <div class="akal-chat-widget" id="akal-chat">
+        <button type="button" class="akal-chat-fab" id="akal-chat-fab" aria-expanded="false" aria-controls="akal-chat-panel">
+            <svg class="icon"><use href="#i-brain"/></svg>
+            <span class="caption-1" data-i18n="chat_fab">Ask Akal</span>
+        </button>
+
+        <section class="akal-chat-panel" id="akal-chat-panel" aria-label="Akal AI Assistant" hidden>
+            <header class="akal-chat-header">
+                <div class="akal-chat-brand">
+                    <span class="akal-chat-avatar"><svg class="icon"><use href="#i-brain"/></svg></span>
+                    <div>
+                        <div class="caption-1 akal-chat-title">Akal Assistant</div>
+                        <div class="caption-4 muted akal-chat-sub"><span class="status-dot" aria-hidden="true"></span><span data-i18n="chat_sub">Powered by Akal-1B • CV Grounded</span></div>
+                    </div>
+                </div>
+                <button type="button" class="akal-chat-close" id="akal-chat-close" aria-label="Close chat">&times;</button>
+            </header>
+
+            <div class="akal-chat-messages" id="akal-chat-messages">
+                <div class="akal-msg akal-msg-bot" data-i18n="chat_welcome">Halo! Saya Akal, asisten AI pribadi Luqni. Tanyakan seputar keahlian, model Akal LM, riset, proyek, atau cara kolaborasi B2B.</div>
+            </div>
+
+            <div class="akal-chat-quick" id="akal-chat-quick">
+                <button type="button" class="akal-quick-chip caption-3" data-q-id="Apa saja keahlian teknis Luqni?" data-q-en="What are Luqni's technical skills?" data-i18n="chat_q1">Keahlian?</button>
+                <button type="button" class="akal-quick-chip caption-3" data-q-id="Ceritakan tentang model Akal LM" data-q-en="Tell me about Akal LM models" data-i18n="chat_q2">Model Akal?</button>
+                <button type="button" class="akal-quick-chip caption-3" data-q-id="Apa saja proyek live dan riset Luqni?" data-q-en="What live projects and research has Luqni shipped?" data-i18n="chat_q3">Proyek &amp; Riset?</button>
+                <button type="button" class="akal-quick-chip caption-3" data-q-id="Bagaimana cara kolaborasi B2B dengan Luqni?" data-q-en="How can I collaborate with Luqni?" data-i18n="chat_q4">Kolaborasi?</button>
+            </div>
+
+            <form class="akal-chat-form" id="akal-chat-form">
+                <input type="text" class="akal-chat-input body-6" id="akal-chat-input" autocomplete="off" data-i18n-placeholder="chat_placeholder" placeholder="Tanyakan tentang CV Luqni..." required />
+                <button type="submit" class="akal-chat-send" id="akal-chat-send" aria-label="Send">
+                    <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+                </button>
+            </form>
+        </section>
+    </div>
+
+    <script src="script.js?v=4.3" defer></script>
 </body>
 
 </html>

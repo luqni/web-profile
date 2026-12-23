@@ -84,7 +84,15 @@ const translations = {
         cta_scope_3: 'Full stack backend systems',
         cta_linkedin: 'Connect on LinkedIn',
         cta_mail: 'Start a project via email',
-        footer_copy: '© 2026 Muhammad Luqni Baehaqi. All rights reserved.'
+        footer_copy: '© 2026 Muhammad Luqni Baehaqi. All rights reserved.',
+        chat_fab: 'Ask Akal',
+        chat_sub: 'Powered by Akal-1B • CV Grounded',
+        chat_welcome: 'Hi! I am Akal, Luqni\'s personal AI assistant. Ask me about his skills, Akal LM models, research papers, live projects, or B2B collaboration.',
+        chat_q1: 'Skills?',
+        chat_q2: 'Akal Models?',
+        chat_q3: 'Projects & Research?',
+        chat_q4: 'Collaborate?',
+        chat_placeholder: 'Ask about Luqni\'s CV...'
     },
     id: {
         title: 'Muhammad Luqni Baehaqi | Software engineer dan arsitek AI',
@@ -166,7 +174,15 @@ const translations = {
         cta_scope_3: 'Rekayasa backend produksi',
         cta_linkedin: 'Terhubung di LinkedIn',
         cta_mail: 'Diskusi proyek lewat email',
-        footer_copy: '© 2026 Muhammad Luqni Baehaqi. Seluruh hak cipta dilindungi.'
+        footer_copy: '© 2026 Muhammad Luqni Baehaqi. Seluruh hak cipta dilindungi.',
+        chat_fab: 'Tanya Akal',
+        chat_sub: 'Didukung Akal-1B • Basis CV',
+        chat_welcome: 'Halo! Saya Akal, asisten AI pribadi Luqni. Tanyakan seputar keahlian, model Akal LM, riset, proyek, atau cara kolaborasi B2B.',
+        chat_q1: 'Keahlian?',
+        chat_q2: 'Model Akal?',
+        chat_q3: 'Proyek & Riset?',
+        chat_q4: 'Kolaborasi?',
+        chat_placeholder: 'Tanyakan tentang CV Luqni...'
     }
 };
 
@@ -186,6 +202,11 @@ function updateContent(lang) {
         } else {
             el.textContent = value;
         }
+    });
+
+    document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+        const value = dict[el.getAttribute('data-i18n-placeholder')];
+        if (value) el.setAttribute('placeholder', value);
     });
 
     document.documentElement.lang = lang;
@@ -326,11 +347,100 @@ function initActiveNav() {
     map.forEach((_, section) => observer.observe(section));
 }
 
+/* ───────── Akal Profile Chatbot ───────── */
+function initAkalChatbot() {
+    const fab = document.getElementById('akal-chat-fab');
+    const panel = document.getElementById('akal-chat-panel');
+    const closeBtn = document.getElementById('akal-chat-close');
+    const form = document.getElementById('akal-chat-form');
+    const input = document.getElementById('akal-chat-input');
+    const sendBtn = document.getElementById('akal-chat-send');
+    const messages = document.getElementById('akal-chat-messages');
+    const quickWrap = document.getElementById('akal-chat-quick');
+    if (!fab || !panel || !form || !input || !messages) return;
+
+    const apiEndpoint = (window.location.hostname === '127.0.0.1' || window.location.hostname === 'localhost')
+        ? 'http://127.0.0.1:8080/api/profile-chat'
+        : 'https://akal.luqni.my.id/api/profile-chat';
+
+    const escapeHtml = (s) => String(s || '')
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+    const formatReply = (text) => {
+        let html = escapeHtml(text)
+            .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+            .replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>')
+            .replace(/([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})/g, '<a href="mailto:$1">$1</a>');
+        return html.replace(/\n/g, '<br>');
+    };
+
+    const appendMsg = (text, role) => {
+        const div = document.createElement('div');
+        div.className = `akal-msg akal-msg-${role}`;
+        div.textContent = text;
+        messages.appendChild(div);
+        messages.scrollTop = messages.scrollHeight;
+        return div;
+    };
+
+    const togglePanel = (open) => {
+        panel.hidden = !open;
+        fab.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (open) setTimeout(() => input.focus(), 60);
+    };
+
+    fab.addEventListener('click', () => togglePanel(panel.hidden));
+    if (closeBtn) closeBtn.addEventListener('click', () => togglePanel(false));
+
+    const submitQuestion = async (text) => {
+        const q = (text || '').trim();
+        if (!q || sendBtn.disabled) return;
+        appendMsg(q, 'user');
+        input.value = '';
+        sendBtn.disabled = true;
+
+        const lang = localStorage.getItem('language') || 'en';
+        const typing = appendMsg(lang === 'id' ? 'Akal sedang membaca CV...' : 'Akal is checking CV...', 'bot');
+        try {
+            const res = await fetch(apiEndpoint, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ message: q, lang }),
+            });
+            const data = await res.json();
+            typing.innerHTML = formatReply(data.reply || (lang === 'id' ? 'Maaf, coba lagi sebentar.' : 'Sorry, please try again.'));
+        } catch (err) {
+            typing.textContent = lang === 'id'
+                ? 'Koneksi ke server Akal-1B sedang sibuk. Silakan hubungi mluqnibaehaqi@gmail.com.'
+                : 'Akal-1B server is currently busy. Please reach out via mluqnibaehaqi@gmail.com.';
+        } finally {
+            sendBtn.disabled = false;
+            messages.scrollTop = messages.scrollHeight;
+        }
+    };
+
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        submitQuestion(input.value);
+    });
+
+    if (quickWrap) {
+        quickWrap.querySelectorAll('.akal-quick-chip').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const lang = localStorage.getItem('language') || 'en';
+                const q = lang === 'id' ? btn.dataset.qId : btn.dataset.qEn;
+                submitQuestion(q);
+            });
+        });
+    }
+}
+
 /* ───────── init ───────── */
 function init() {
     initScrollReveal();
     initMenu();
     initActiveNav();
+    initAkalChatbot();
 
     const themeBtn = document.getElementById('theme-toggle');
     const langBtn = document.getElementById('lang-toggle');

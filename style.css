@@ -1170,3 +1170,212 @@ button {
         transform: none;
     }
 }
+
+/* ─────────────────────────────────────────────────────────
+   15. AKAL PROFILE CHATBOT (Cloud Clay Widget)
+   ───────────────────────────────────────────────────────── */
+.akal-chat-widget {
+    position: fixed;
+    right: var(--s-300);
+    bottom: var(--s-300);
+    z-index: 60;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: var(--s-100);
+}
+
+.akal-chat-fab {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s-75);
+    padding: 12px 20px;
+    border: none;
+    border-radius: var(--r-full);
+    background: var(--accent);
+    color: var(--on-accent);
+    font-family: var(--font);
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: var(--elev-accent);
+    transition: transform 220ms var(--ease), background 220ms var(--ease);
+}
+
+.akal-chat-fab:hover {
+    transform: translateY(-2px);
+    background: var(--accent-strong);
+}
+
+.akal-chat-panel {
+    width: min(380px, calc(100vw - 32px));
+    max-height: min(540px, calc(100vh - 110px));
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    color: var(--text);
+    border-radius: var(--r-3xl);
+    box-shadow: var(--elev-card);
+    overflow: hidden;
+}
+
+.akal-chat-panel[hidden] {
+    display: none;
+}
+
+.akal-chat-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--sh-edge);
+}
+
+.akal-chat-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.akal-chat-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: var(--r-full);
+    background: var(--accent-soft);
+    color: var(--accent);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--elev-chip);
+}
+
+.akal-chat-title {
+    font-weight: 700;
+    color: var(--text);
+}
+
+.akal-chat-sub {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.akal-chat-close {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: var(--r-full);
+    background: var(--bg);
+    color: var(--muted);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: var(--elev-chip);
+}
+
+.akal-chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.akal-msg {
+    max-width: 88%;
+    padding: 10px 14px;
+    border-radius: var(--r-2xl);
+    font-size: 13.5px;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.akal-msg-bot {
+    align-self: flex-start;
+    background: var(--bg);
+    color: var(--text);
+    box-shadow: var(--elev-chip);
+}
+
+.akal-msg-user {
+    align-self: flex-end;
+    background: var(--accent);
+    color: var(--on-accent);
+}
+
+.akal-msg-bot a {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+.akal-chat-quick {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 0 16px 10px;
+}
+
+.akal-quick-chip {
+    border: none;
+    border-radius: var(--r-full);
+    background: var(--bg);
+    color: var(--text);
+    padding: 6px 11px;
+    font-family: var(--font);
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: var(--elev-chip);
+    transition: transform 180ms var(--ease);
+}
+
+.akal-quick-chip:hover {
+    transform: translateY(-1px);
+    color: var(--accent);
+}
+
+.akal-chat-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px 14px;
+    border-top: 1px solid var(--sh-edge);
+}
+
+.akal-chat-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    border-radius: var(--r-full);
+    background: var(--bg);
+    color: var(--text);
+    padding: 10px 16px;
+    font-family: var(--font);
+    box-shadow: var(--well);
+}
+
+.akal-chat-send {
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: var(--r-full);
+    background: var(--accent);
+    color: var(--on-accent);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: var(--elev-accent);
+    flex-shrink: 0;
+}
+
+.akal-chat-send:disabled {
+    opacity: 0.55;
+    cursor: wait;
+}
+
+@media (max-width: 520px) {
+    .akal-chat-widget {
+        right: var(--s-200);
+        bottom: var(--s-200);
+    }
+}
