@@ -1415,7 +1415,11 @@ button {
 
     .akal-chat-panel {
         width: calc(100vw - 32px);
-        height: min(76dvh, 560px);
-        max-height: calc(100dvh - 88px);
+        height: auto;
+        max-height: calc(100dvh - 32px);
+    }
+
+    .akal-chat-messages {
+        max-height: 45dvh;
     }
 }

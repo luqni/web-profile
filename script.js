@@ -392,7 +392,7 @@ function initAkalChatbot() {
         panel.hidden = !open;
         document.body.classList.toggle('chat-open', open);
         fab.setAttribute('aria-expanded', open ? 'true' : 'false');
-        if (open) setTimeout(() => input.focus(), 60);
+        if (open && window.innerWidth > 520) setTimeout(() => input.focus(), 60);
     };
 
     fab.addEventListener('click', () => togglePanel(panel.hidden));
