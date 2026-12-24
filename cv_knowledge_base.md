@@ -13,6 +13,7 @@
 - **GitHub:** https://github.com/luqni
 - **Hugging Face:** https://huggingface.co/akal-lm
 - **Threads:** https://www.threads.net/@muhammadluqnibaehaqi
+- **Blog Pribadi:** *Pengembara Waktu* (tulisan seputar teknologi, arsitektur sistem, dan fenomena digital)
 
 ---
 
@@ -79,12 +80,14 @@ Luqni telah menulis **4 Technical Research Papers (Vol. 1–4)** serta membangun
 
 ---
 
-## 7. Proyek Open Source & Developer Tooling (GitHub)
-1. **Antigravity Telegram Bridge** (`https://github.com/luqni/antigravity-telegram-bridge`) — Kendali jarak jauh Google Antigravity CLI via Telegram dengan tombol persetujuan inline, mode rencana *dry-run*, dan *fail-secure timeout* 180 detik.
-2. **Shifr Shield — MCP Gateway** (`https://github.com/luqni/poc-mcp-101`) — Firewall *zero-trust* berbasis Model Context Protocol antara agen LLM dan database (penegakan SQL *read-only*, whitelist tabel, *PII masking*, dan audit log).
-3. **Virtual Office / Mission Control** (`https://github.com/luqni/mission-controll-101`) — Tim rekayasa perangkat lunak otonom via Telegram (agen Researcher, Developer, dan QA berkoordinasi dengan memori persisten).
-4. **Hawkeye AI Pentest** (`https://github.com/luqni/auto-pentest-with-crewai`) — Alur kerja *red-team penetration testing* otomatis berbasis CrewAI dan Gemini (rekognisi port, analisis XSS/SQLi, dan laporan Markdown).
-5. **Hermes Job Crawler** (`https://github.com/luqni/hermes-agent-get-loker`) — Pipeline agen Hermes *headless* untuk mengumpulkan, menormalisasi, dan menduplikasi data lowongan kerja Indonesia.
+## 7. Proyek Open Source & Developer Tooling (GitHub `@luqni`)
+1. **Akal Starter** (`https://github.com/luqni/akal-starter`) — Paket starter siap pakai untuk menjalankan ekosistem Model Akal (`Akal-1B`, `Akal-Nano-270M`, `Akal-Embed-Indo`, `Akal-Islamic-1B`) secara 100% offline di laptop/PC maupun HP Android/iPhone, lengkap dengan Web UI & CLI RAG offline.
+2. **Antigravity Telegram Bridge** (`https://github.com/luqni/antigravity-telegram-bridge`) — Kendali jarak jauh Google Antigravity CLI via Telegram dengan tombol persetujuan inline, mode rencana *dry-run*, dan *fail-secure timeout* 180 detik.
+3. **Shifr Shield — MCP Gateway** (`https://github.com/luqni/poc-mcp-101`) — Firewall *zero-trust* berbasis Model Context Protocol antara agen LLM dan database (penegakan SQL *read-only*, whitelist tabel, *PII masking*, dan audit log).
+4. **Virtual Office / Mission Control** (`https://github.com/luqni/mission-controll-101`) — Tim rekayasa perangkat lunak otonom via Telegram (agen Researcher, Developer, dan QA berkoordinasi dengan memori persisten).
+5. **Hawkeye AI Pentest** (`https://github.com/luqni/auto-pentest-with-crewai`) — Alur kerja *red-team penetration testing* otomatis berbasis CrewAI dan Gemini (rekognisi port, analisis XSS/SQLi, dan laporan Markdown).
+6. **Hermes Job Crawler** (`https://github.com/luqni/hermes-agent-get-loker`) — Pipeline agen Hermes *headless* untuk mengumpulkan, menormalisasi, dan menduplikasi data lowongan kerja Indonesia.
+7. **Budget App & Proyek Web Lainnya** (`budget-app`, `kuis-online`, `SIMas`) — Aplikasi keuangan keluarga berbasis Laravel 11 + Docker bernuansa Islami, platform kuis/ujian berbasis web, serta Sistem Informasi Masjid.
 
 ---
 
