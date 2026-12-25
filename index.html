@@ -12,7 +12,7 @@
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://luqni.my.id/">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet" href="style.css?v=4.7">
+    <link rel="stylesheet" href="style.css?v=4.8">
 
     <!-- Apply saved theme before first paint -->
     <script>
@@ -576,9 +576,13 @@
 
     <!-- ───────── Akal Profile Chatbot (Cloud Clay) ───────── -->
     <div class="akal-chat-widget" id="akal-chat">
-        <button type="button" class="akal-chat-fab" id="akal-chat-fab" aria-expanded="false" aria-controls="akal-chat-panel">
-            <svg class="icon"><use href="#i-brain"/></svg>
-            <span class="caption-1" data-i18n="chat_fab">Ask about Luqni</span>
+        <button type="button" class="akal-chat-fab" id="akal-chat-fab" aria-expanded="false" aria-controls="akal-chat-panel" aria-label="Ask about Luqni">
+            <span class="akal-orb-glow" aria-hidden="true"></span>
+            <span class="akal-orb-ring" aria-hidden="true"></span>
+            <span class="akal-orb-core" aria-hidden="true">
+                <svg class="icon"><use href="#i-brain"/></svg>
+            </span>
+            <span class="sr-only" data-i18n="chat_fab">Ask about Luqni</span>
         </button>
 
         <section class="akal-chat-panel" id="akal-chat-panel" aria-label="Luqni Profile Assistant" hidden>
@@ -613,7 +617,7 @@
         </section>
     </div>
 
-    <script src="script.js?v=4.7" defer></script>
+    <script src="script.js?v=4.8" defer></script>
 </body>
 
 </html>
