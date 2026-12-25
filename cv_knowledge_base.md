@@ -47,22 +47,24 @@ Prinsip utamanya adalah *"Moving beyond prompt wrappers"* — merancang perangka
 ---
 
 ## 4. Ekosistem Model AI Terbuka (`Akal LM` — Hugging Face)
-Luqni adalah kreator keluarga model **Akal Edge AI** (`https://huggingface.co/akal-lm`) dengan total **7.500+ unduhan** di Hugging Face across **6 model terbuka**:
-1. **`Akal-1B-GGUF`** (5.200+ unduhan): Model bahasa Indonesia ringkas terkuantisasi `Q4_K_M` (762 MB) yang berjalan cepat di CPU dengan RAM di bawah 1 GB.
-2. **`Akal-Islamic-1B`** (710+ unduhan): Model AI ringan khusus domain fiqih dan literasi turats Islam berbahasa Indonesia, terintegrasi dengan RAG Maktabah Syamilah.
-3. **`Akal-Nano-270M-GGUF`** (620+ unduhan): Model ultra-ringan 270M parameter untuk perangkat sangat terbatas.
-4. **`Akal-Embed-GGUF`** (520+ unduhan): Model *embedding* Bahasa Indonesia (`akal-embed-indo`) untuk pencarian semantik lokal pada CPU.
-5. **`Akal-Rerank-GGUF`** (470+ unduhan): Model *cross-encoder reranker* lokal untuk meningkatkan akurasi retrieval RAG.
-6. **`Akal-Decision-0.6B-GGUF`**: Model khusus klasifikasi niat, *routing*, dan pengambilan keputusan agen.
+Luqni adalah kreator keluarga model **Akal Edge AI** (`https://huggingface.co/akal-lm`) dengan total **8.655+ unduhan sepanjang waktu** di Hugging Face across **7 model terbuka**:
+1. **`Akal-1B-GGUF`** (6.049+ unduhan sepanjang waktu): Model bahasa Indonesia ringkas terkuantisasi `Q4_K_M` (762 MB) yang berjalan cepat di CPU dengan RAM di bawah 1 GB.
+2. **`Akal-Islamic-1B`** (732+ unduhan sepanjang waktu): Model AI ringan khusus domain fiqih dan literasi turats Islam berbahasa Indonesia, terintegrasi dengan RAG Maktabah Syamilah.
+3. **`Akal-Nano-270M-GGUF`** (636+ unduhan sepanjang waktu): Model ultra-ringan 270M parameter untuk perangkat sangat terbatas.
+4. **`Akal-Embed-GGUF`** (529+ unduhan sepanjang waktu): Model *embedding* Bahasa Indonesia (`akal-embed-indo`) untuk pencarian semantik lokal pada CPU.
+5. **`Akal-Rerank-GGUF`** (479+ unduhan sepanjang waktu): Model *cross-encoder reranker* lokal untuk meningkatkan akurasi retrieval RAG.
+6. **`Akal-Decision-0.6B-GGUF`** (230+ unduhan sepanjang waktu): Model khusus klasifikasi niat, *routing*, dan pengambilan keputusan agen.
+7. **`Akal-MCU`** (`9,3 KB` Router Q4_0 + `481,5 KB` Tiny-1M Q4_0, Pure ISO C99): Model AI Bahasa Indonesia 100% offline untuk mikrokontroler & IoT (teruji langsung di hardware fisik Wemos D1 Mini ESP8266 @ 160 MHz: 21/21 = 100%, 18,12 ms, 0 byte memory leak).
 
 ---
 
 ## 5. Riset & Publikasi Teknis
-Luqni telah menulis **4 Technical Research Papers (Vol. 1–4)** serta membangun **100K Islamic Taxonomy**:
+Luqni telah menulis **5 Technical Research Papers (Vol. 1–5)** serta membangun **100K Islamic Taxonomy**:
 1. *Akal Edge LLM Research Paper (Vol. 1)* — Arsitektur kuantisasi GGUF & kalibrasi *imatrix* Bahasa Indonesia.
 2. *Akal Embed & RAG Research Paper (Vol. 2)* — Pencarian semantik & *reranking* lokal berbasis CPU.
 3. *Akal Vol. 3 Architecture Research Paper* — Desain sistem agen otonom & *self-learning* 2 lapis.
 4. *Akal Vol. 4 Benchmark Islamic Research Paper* — Evaluasi & *benchmark* model AI domain keislaman beserta taksonomi 100K topik.
+5. *Akal Vol. 5 MCU & IoT Research Paper* — Arsitektur Dual-Tier Akal-MCU (< 1 MB), kuantisasi Q4_0 + INT8 KV-Cache, dan runtime Pure ISO C99.
 
 ---
 
