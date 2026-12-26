@@ -11,6 +11,10 @@
     <meta name="author" content="Muhammad Luqni Baehaqi">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://luqni.my.id/">
+    <link rel="alternate" hreflang="en" href="https://luqni.my.id/">
+    <link rel="alternate" hreflang="id" href="https://luqni.my.id/">
+    <link rel="alternate" hreflang="x-default" href="https://luqni.my.id/">
+    <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://luqni.my.id/llms.txt">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="style.css?v=4.8">
 
@@ -26,21 +30,24 @@
     </script>
 
     <meta name="keywords"
-        content="Muhammad Luqni Baehaqi, software engineer, AI architect, edge AI, autonomous agents, backend engineer, Laravel, Spring Boot, Golang, Python, Indonesia">
+        content="Muhammad Luqni Baehaqi, software engineer, AI architect, edge AI, Akal LM, Akal-1B, Akal-MCU, private AI Indonesia, autonomous agents, backend engineer, Laravel, Spring Boot, Golang, Python, Indonesia">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Muhammad Luqni Baehaqi">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="id_ID">
     <meta property="og:url" content="https://luqni.my.id/">
     <meta property="og:title" content="Muhammad Luqni Baehaqi | Software engineer and AI architect">
     <meta property="og:description"
-        content="Distributed backends, edge AI models, and autonomous agent workflows that keep running in production.">
+        content="Distributed backends, edge AI models (Akal LM, 8,655+ Hugging Face downloads), and autonomous agent workflows that keep running in production.">
     <meta property="og:image" content="https://luqni.my.id/og-image.png">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Muhammad Luqni Baehaqi | Software engineer and AI architect">
     <meta name="twitter:description"
-        content="Distributed backends, edge AI models, and autonomous agent workflows that keep running in production.">
+        content="Distributed backends, edge AI models (Akal LM), and autonomous agent workflows that keep running in production.">
     <meta name="twitter:image" content="https://luqni.my.id/og-image.png">
 
     <meta name="geo.region" content="ID">
@@ -49,18 +56,99 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Muhammad Luqni Baehaqi",
-      "jobTitle": "Software engineer and AI architect",
-      "url": "https://luqni.my.id",
-      "sameAs": [
-        "https://linkedin.com/in/muhammad-luqni-baehaqi",
-        "https://github.com/luqni",
-        "https://huggingface.co/akal-lm"
-      ],
-      "knowsAbout": ["Distributed systems", "Edge AI", "Autonomous agents", "Spring Boot", "Laravel", "Golang", "Python"],
-      "address": { "@type": "PostalAddress", "addressCountry": "ID" },
-      "description": "Software engineer who builds distributed backends, edge AI models, and autonomous agent workflows."
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://luqni.my.id/#person",
+          "name": "Muhammad Luqni Baehaqi",
+          "alternateName": ["Luqni Baehaqi", "Luqni"],
+          "jobTitle": "Software Engineer and Edge AI Architect",
+          "url": "https://luqni.my.id/",
+          "email": "mailto:mluqnibaehaqi@gmail.com",
+          "image": "https://luqni.my.id/og-image.png",
+          "nationality": { "@type": "Country", "name": "Indonesia" },
+          "address": { "@type": "PostalAddress", "addressCountry": "ID" },
+          "sameAs": [
+            "https://linkedin.com/in/muhammad-luqni-baehaqi",
+            "https://github.com/luqni",
+            "https://huggingface.co/akal-lm",
+            "https://luqni.github.io/akal-lm-web/",
+            "https://www.threads.net/@muhammadluqnibaehaqi"
+          ],
+          "knowsAbout": [
+            "Edge AI",
+            "Small Language Models",
+            "GGUF Quantization",
+            "Microcontroller AI (C99)",
+            "Retrieval-Augmented Generation (RAG)",
+            "Model Context Protocol (MCP)",
+            "Autonomous AI Agents",
+            "Distributed Systems",
+            "Python",
+            "Golang",
+            "Spring Boot",
+            "Laravel"
+          ],
+          "description": "Indonesian software engineer and Edge AI systems architect. Creator of Akal LM (7 open-source Indonesian AI models with 8,655+ Hugging Face downloads), Akal-MCU (< 1 MB bare-metal C99 AI), and 5 production web platforms."
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://luqni.my.id/#website",
+          "url": "https://luqni.my.id/",
+          "name": "Muhammad Luqni Baehaqi",
+          "inLanguage": ["en", "id"],
+          "publisher": { "@id": "https://luqni.my.id/#person" }
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "@id": "https://luqni.my.id/#akal-lm",
+          "name": "Akal LM Ecosystem",
+          "description": "Open-source sovereign Indonesian Edge AI model family (Akal-1B, Akal-Islamic-1B, Akal-Nano-270M, Akal-Embed, Akal-Rerank, Akal-Decision-0.6B, and Akal-MCU C99) running 100% offline from 9.28 KB microcontrollers to standard CPUs.",
+          "url": "https://luqni.github.io/akal-lm-web/",
+          "codeRepository": "https://github.com/luqni/akal-starter",
+          "programmingLanguage": ["Python", "C"],
+          "license": "https://opensource.org/licenses/Apache-2.0",
+          "author": { "@id": "https://luqni.my.id/#person" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://luqni.my.id/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Who is Muhammad Luqni Baehaqi?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Muhammad Luqni Baehaqi is an Indonesian software engineer and Edge AI systems architect who builds distributed backends, offline Small Language Models (Akal LM), bare-metal microcontroller AI (Akal-MCU), and autonomous agent workflows."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is Akal LM?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Akal LM is an independent Indonesian open-source Edge AI research initiative created by Muhammad Luqni Baehaqi, offering 7 public models on Hugging Face (8,655+ all-time downloads) ranging from 9.28 KB C99 microcontroller routers (Akal-MCU) to 768 MB offline Indonesian LLMs (Akal-1B and Akal-Islamic-1B)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Muhammad Luqni Baehaqi offer offline Private AI implementation for businesses in Indonesia?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Through Akal Private AI (luqni.my.id/private-ai.html), he implements 100% offline, UU PDP-compliant internal RAG and AI assistants running on standard office laptops/PCs with zero monthly API fees."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I collaborate with Muhammad Luqni Baehaqi?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can connect via LinkedIn (linkedin.com/in/muhammad-luqni-baehaqi) or email mluqnibaehaqi@gmail.com for Edge AI research, on-premise RAG deployment, IoT microcontroller AI, or backend systems architecture."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 </head>
