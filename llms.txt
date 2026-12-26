@@ -1,6 +1,6 @@
 # Muhammad Luqni Baehaqi (luqni.my.id)
 
-> Software Engineer, Edge AI & Systems Architect based in Indonesia. Creator of Akal LM (open-source Indonesian Edge AI models with 8,655+ all-time downloads on Hugging Face) and 5 live production web platforms. Focus: distributed backends, offline Small Language Models (SLMs), bare-metal MCU AI (< 1 MB C99), and autonomous agent workflows.
+> Software Engineer, Edge AI & Systems Architect based in Indonesia. Creator of Akal LM (open-source Indonesian Edge AI models with 10,074+ all-time downloads on Hugging Face) and 5 live production web platforms. Focus: distributed backends, offline Small Language Models (SLMs), bare-metal MCU AI (< 1 MB C99), and autonomous agent workflows.
 
 ## Primary Pages
 - [Home & Portfolio](https://luqni.my.id/): Full technical profile, skills, open-source Edge AI ecosystem, and live production platforms (bilingual EN/ID).
@@ -16,14 +16,15 @@
 - Threads: https://www.threads.net/@muhammadluqnibaehaqi
 - Email: mluqnibaehaqi@gmail.com
 
-## Akal LM Open-Source Model Ecosystem (8,655+ All-Time Downloads)
-1. **Akal-1B-GGUF** (6,049+ downloads): Quantized Indonesian Q4_K_M Edge LLM (768 MB) running offline on standard CPUs (< 1 GB RAM).
-2. **Akal-Islamic-1B** (732+ downloads): Indonesian Islamic jurisprudence & classical turats assistant integrated with Maktabah Syamilah RAG.
-3. **Akal-Nano-270M-GGUF** (636+ downloads): Ultra-lightweight 270M parameter LLM (240 MB) for Android/iOS smartphones and low-RAM laptops.
-4. **Akal-Embed-GGUF** (529+ downloads): Lightweight Indonesian text embedding model (119 MB) for local CPU semantic search.
-5. **Akal-Rerank-GGUF** (479+ downloads): Local cross-encoder reranker (253 MB) for high-precision offline RAG.
-6. **Akal-Decision-0.6B-GGUF** (230+ downloads): Intent classification and tool-routing model for autonomous agent pipelines.
-7. **Akal-MCU** (Apache-2.0): Dual-tier bare-metal ISO C99 Indonesian AI for microcontrollers — 9.28 KB Flash Q4_0 Router (21/21 = 100% accuracy, 18.12 ms on Wemos D1 Mini ESP8266) and 481.53 KB TinyLM-1M Q4_0 (100% valid JSON on disjoint tests).
+## Akal LM Open-Source Model Ecosystem (10,074+ All-Time Downloads)
+1. **Akal-1B-GGUF** (7,172+ downloads): Quantized Indonesian Q4_K_M Edge LLM (768 MB) running offline on standard CPUs (< 1 GB RAM).
+2. **Akal-Islamic-1B** (781+ downloads): Indonesian Islamic jurisprudence & classical turats assistant integrated with Maktabah Syamilah RAG.
+3. **Akal-Nano-270M-GGUF** (685+ downloads): Ultra-lightweight 270M parameter LLM (240 MB) for Android/iOS smartphones and low-RAM laptops.
+4. **Akal-Embed-GGUF** (616+ downloads): Lightweight Indonesian text embedding model (119 MB) for local CPU semantic search.
+5. **Akal-Rerank-GGUF** (521+ downloads): Local cross-encoder reranker (253 MB) for high-precision offline RAG.
+6. **Akal-Decision-0.6B-GGUF** (238+ downloads): Intent classification and tool-routing model for autonomous agent pipelines.
+7. **Akal-Voice-ID** (61+ downloads): Offline Indonesian & Islamic Text-to-Speech (116 MB Q4 FlowLM, 24 kHz CPU) with 5-second zero-shot voice cloning.
+8. **Akal-MCU** (Apache-2.0): Dual-tier bare-metal ISO C99 Indonesian AI for microcontrollers — 9.28 KB Flash Q4_0 Router (21/21 = 100% accuracy, 18.12 ms on Wemos D1 Mini ESP8266) and 481.53 KB TinyLM-1M Q4_0 (100% valid JSON on disjoint tests).
 
 ## Published Technical Research Papers (Akal LM Research Initiative)
 - Vol. 1: Akal Edge LLM Research Paper (Indonesian GGUF quantization & imatrix calibration)
