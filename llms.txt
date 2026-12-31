@@ -24,7 +24,8 @@
 5. **Akal-Rerank-GGUF** (715+ downloads): Local cross-encoder reranker (253 MB) for high-precision offline RAG.
 6. **Akal-Decision-0.6B-GGUF** (240+ downloads): Intent classification and tool-routing model for autonomous agent pipelines.
 7. **Akal-Voice-ID** (101+ downloads): Offline Indonesian & Islamic Text-to-Speech (116 MB Q4 FlowLM, 24 kHz CPU) with 5-second zero-shot voice cloning.
-8. **Akal-MCU** (Apache-2.0): Dual-tier bare-metal ISO C99 Indonesian AI for microcontrollers — 9.28 KB Flash Q4_0 Router (21/21 = 100% accuracy, 18.12 ms on Wemos D1 Mini ESP8266) and 481.53 KB TinyLM-1M Q4_0 (100% valid JSON on disjoint tests).
+8. **Akal-STT-ID** (`167.11 MB` GGML Q5_0, Apache-2.0): Offline Indonesian & Islamic Speech-to-Text running on CPU with Adaptive RMS VAD and deterministic Inverse Text Normalization (`Rp`, `WIB`, `°C`, `QS.`, `HR.`).
+9. **Akal-MCU** (Apache-2.0): Dual-tier bare-metal ISO C99 Indonesian AI for microcontrollers — 9.28 KB Flash Q4_0 Router (21/21 = 100% accuracy, 18.12 ms on Wemos D1 Mini ESP8266) and 481.53 KB TinyLM-1M Q4_0 (100% valid JSON on disjoint tests).
 
 ## Published Technical Research Papers (Akal LM Research Initiative)
 - Vol. 1: Akal Edge LLM Research Paper (Indonesian GGUF quantization & imatrix calibration)

@@ -47,14 +47,16 @@ Prinsip utamanya adalah *"Moving beyond prompt wrappers"* — merancang perangka
 ---
 
 ## 4. Ekosistem Model AI Terbuka (`Akal LM` — Hugging Face)
-Luqni adalah kreator keluarga model **Akal Edge AI** (`https://huggingface.co/akal-lm`) dengan total **12.820+ unduhan sepanjang waktu** di Hugging Face across **8 model terbuka**:
+Luqni adalah kreator keluarga model **Akal Edge AI** (`https://huggingface.co/akal-lm`) dengan total **12.820+ unduhan sepanjang waktu** di Hugging Face across **9 model terbuka**:
 1. **`Akal-1B-GGUF`** (7.407+ unduhan sepanjang waktu): Model bahasa Indonesia ringkas terkuantisasi `Q4_K_M` (762 MB) yang berjalan cepat di CPU dengan RAM di bawah 1 GB.
 2. **`Akal-Islamic-1B`** (732+ unduhan sepanjang waktu): Model AI ringan khusus domain fiqih dan literasi turats Islam berbahasa Indonesia, terintegrasi dengan RAG Maktabah Syamilah.
 3. **`Akal-Nano-270M-GGUF`** (636+ unduhan sepanjang waktu): Model ultra-ringan 270M parameter untuk perangkat sangat terbatas.
 4. **`Akal-Embed-GGUF`** (529+ unduhan sepanjang waktu): Model *embedding* Bahasa Indonesia (`akal-embed-indo`) untuk pencarian semantik lokal pada CPU.
 5. **`Akal-Rerank-GGUF`** (479+ unduhan sepanjang waktu): Model *cross-encoder reranker* lokal untuk meningkatkan akurasi retrieval RAG.
 6. **`Akal-Decision-0.6B-GGUF`** (230+ unduhan sepanjang waktu): Model khusus klasifikasi niat, *routing*, dan pengambilan keputusan agen.
-7. **`Akal-MCU`** (`9,3 KB` Router Q4_0 + `481,5 KB` Tiny-1M Q4_0, Pure ISO C99): Model AI Bahasa Indonesia 100% offline untuk mikrokontroler & IoT (teruji langsung di hardware fisik Wemos D1 Mini ESP8266 @ 160 MHz: 21/21 = 100%, 18,12 ms, 0 byte memory leak).
+7. **`Akal-Voice-ID`** (`116 MB` Q4, Apache-2.0): Text-to-Speech Bahasa Indonesia & Islami offline di CPU (24 kHz) dengan *5-second zero-shot voice cloning* serta SSML.
+8. **`Akal-STT-ID`** (`167 MB` GGML Q5_0, Apache-2.0): Speech-to-Text Bahasa Indonesia & Islami offline di CPU dengan *Adaptive RMS VAD* dan *Inverse Text Normalizer* (`Rp`, `WIB`, `°C`, `QS.`, `HR.`).
+9. **`Akal-MCU`** (`9,3 KB` Router Q4_0 + `481,5 KB` Tiny-1M Q4_0, Pure ISO C99): Model AI Bahasa Indonesia 100% offline untuk mikrokontroler & IoT (teruji langsung di hardware fisik Wemos D1 Mini ESP8266 @ 160 MHz: 21/21 = 100%, 18,12 ms, 0 byte memory leak).
 
 ---
 
