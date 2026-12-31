@@ -38,7 +38,7 @@ const translations = {
         os_title: 'Open models and agent systems',
         os_sub: 'Proven code and quantized models built in the open, ready to adapt for your team.',
         akal_suite_badge: 'Featured AI ecosystem',
-        akal_growing: '11,223+ all-time downloads and growing',
+        akal_growing: '12,820+ all-time downloads and growing',
         akal_suite_title: 'Akal Edge AI Model Suite',
         akal_suite_desc: 'A family of compact Indonesian, domain, and microcontroller AI models (from 762 MB GGUF down to 9.3 KB Pure C99), backed by 5 technical research papers (Vol. 1–5) and a 100K Islamic taxonomy. Built to run fast on standard CPUs under 1 GB of RAM—and even Rp35k MCUs—with zero GPU bills.',
         akal_cta_partner: 'Deploy private AI',
@@ -129,7 +129,7 @@ const translations = {
         os_title: 'Model terbuka dan sistem agen AI',
         os_sub: 'Kode teruji dan model terkuantisasi yang dibangun terbuka, siap diadaptasi untuk tim Anda.',
         akal_suite_badge: 'Ekosistem AI unggulan',
-        akal_growing: '11.223+ unduhan sepanjang waktu dan terus bertambah',
+        akal_growing: '12.820+ unduhan sepanjang waktu dan terus bertambah',
         akal_suite_title: 'Akal Edge AI Model Suite',
         akal_suite_desc: 'Kumpulan model AI bahasa Indonesia, domain khusus, hingga mikrokontroler (dari 762 MB GGUF sampai 9,3 KB Pure C99), didukung 5 makalah riset teknis (Vol. 1–5) serta taksonomi Islami 100K. Berjalan cepat di CPU standar di bawah 1 GB RAM—hingga MCU Rp35 ribuan—tanpa biaya GPU.',
         akal_cta_partner: 'Pasang AI privat',
@@ -503,7 +503,7 @@ async function initLiveHfDownloads() {
             document.querySelectorAll('[data-hf-1b-chip]').forEach((el) => { el.textContent = `Akal 1B GGUF (${fmt1b})`; });
         }
     } catch (_) {
-        /* Fallback silently to baked-in 11,223+ / 7,407+ numbers */
+        /* Fallback silently to baked-in 12,820+ / 8,822+ numbers */
     }
 }
 
