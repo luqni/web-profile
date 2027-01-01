@@ -1,6 +1,6 @@
 # Muhammad Luqni Baehaqi (luqni.my.id)
 
-> Software Engineer, Edge AI & Systems Architect based in Indonesia. Creator of Akal LM (open-source Indonesian Edge AI models with 12,820+ all-time downloads on Hugging Face) and 5 live production web platforms. Focus: distributed backends, offline Small Language Models (SLMs), bare-metal MCU AI (< 1 MB C99), and autonomous agent workflows.
+> Software Engineer, Edge AI & Systems Architect based in Indonesia. Creator of Akal LM (open-source Indonesian Edge AI models with 13,105+ all-time downloads on Hugging Face) and 5 live production web platforms. Focus: distributed backends, offline Small Language Models (SLMs), bare-metal MCU AI (< 1 MB C99), and autonomous agent workflows.
 
 ## Primary Pages
 - [Home & Portfolio](https://luqni.my.id/): Full technical profile, skills, open-source Edge AI ecosystem, and live production platforms (bilingual EN/ID).
@@ -16,8 +16,8 @@
 - Threads: https://www.threads.net/@muhammadluqnibaehaqi
 - Email: mluqnibaehaqi@gmail.com
 
-## Akal LM Open-Source Model Ecosystem (12,820+ All-Time Downloads)
-1. **Akal-1B-GGUF** (8,822+ downloads): Quantized Indonesian Q4_K_M Edge LLM (768 MB) running offline on standard CPUs (< 1 GB RAM).
+## Akal LM Open-Source Model Ecosystem (13,105+ All-Time Downloads)
+1. **Akal-1B-GGUF** (9,052+ downloads): Quantized Indonesian Q4_K_M Edge LLM (768 MB) running offline on standard CPUs (< 1 GB RAM).
 2. **Akal-Islamic-1B** (885+ downloads): Indonesian Islamic jurisprudence & classical turats assistant integrated with Maktabah Syamilah RAG.
 3. **Akal-Nano-270M-GGUF** (965+ downloads): Ultra-lightweight 270M parameter LLM (240 MB) for Android/iOS smartphones and low-RAM laptops.
 4. **Akal-Embed-GGUF** (910+ downloads): Lightweight Indonesian text embedding model (119 MB) for local CPU semantic search.

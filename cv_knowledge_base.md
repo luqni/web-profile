@@ -47,7 +47,7 @@ Prinsip utamanya adalah *"Moving beyond prompt wrappers"* — merancang perangka
 ---
 
 ## 4. Ekosistem Model AI Terbuka (`Akal LM` — Hugging Face)
-Luqni adalah kreator keluarga model **Akal Edge AI** (`https://huggingface.co/akal-lm`) dengan total **12.820+ unduhan sepanjang waktu** di Hugging Face across **9 model terbuka**:
+Luqni adalah kreator keluarga model **Akal Edge AI** (`https://huggingface.co/akal-lm`) dengan total **13.105+ unduhan sepanjang waktu** di Hugging Face across **9 model terbuka**:
 1. **`Akal-1B-GGUF`** (7.407+ unduhan sepanjang waktu): Model bahasa Indonesia ringkas terkuantisasi `Q4_K_M` (762 MB) yang berjalan cepat di CPU dengan RAM di bawah 1 GB.
 2. **`Akal-Islamic-1B`** (732+ unduhan sepanjang waktu): Model AI ringan khusus domain fiqih dan literasi turats Islam berbahasa Indonesia, terintegrasi dengan RAG Maktabah Syamilah.
 3. **`Akal-Nano-270M-GGUF`** (636+ unduhan sepanjang waktu): Model ultra-ringan 270M parameter untuk perangkat sangat terbatas.
